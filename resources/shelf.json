@@ -1,0 +1,457 @@
+{
+  "imprint": {
+    "org": "geometor",
+    "repo": "orders",
+    "title": "Geometric Orders",
+    "subtitle": "Exact Symbolic Proportional Canons, Deductive Axiom Hierarchies, Polyhedral & Symmetry Orders",
+    "domain": "geometry",
+    "protocol_version": "1.0"
+  },
+  "pillars": {
+    "deductive-orders": {
+      "title": "Deductive & Axiomatic Orders",
+      "subtitle": "Axiom-to-proposition dependency DAGs, Hilbert's Axioms of Order, and Pappus's problem hierarchy",
+      "accent": "#8b3a3a"
+    },
+    "proportional-orders": {
+      "title": "Proportional, Musical & Metallic Orders",
+      "subtitle": "Classical means, Palladian ratios, golden/metallic means, and Dynamic Symmetry root rectangles",
+      "accent": "#b8860b"
+    },
+    "symmetry-polyhedral-orders": {
+      "title": "Polyhedral, Tiling & Group-Theoretic Orders",
+      "subtitle": "Platonic/Archimedean Schläfli orders, Kepler's Congruentia, Klein's Erlanger Programm, and wallpaper groups",
+      "accent": "#2b5b84"
+    },
+    "constructive-hierarchies": {
+      "title": "Constructive Complexity & Algebraic Field Towers",
+      "subtitle": "Tool-restricted constructions, geometrography, and generation-depth quadratic field orders",
+      "accent": "#2e6f40"
+    }
+  },
+  "stages": [
+    "stage_0_candidate",
+    "stage_1_cataloged",
+    "stage_2_mirrored",
+    "stage_3_folios_vetted",
+    "stage_4_codex_live",
+    "stage_5_parametric_modeled"
+  ],
+  "works": [
+    {
+      "slug": "euclid-elements-deductive-dag",
+      "title": "Elements — Deductive Axiom-to-Proposition Order",
+      "native_title": "Στοιχεῖα (Stoicheia)",
+      "author": "Euclid of Alexandria",
+      "year": "c. 300 BCE",
+      "pillar": "deductive-orders",
+      "order_kind": "deductive_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["Greek", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/euclid/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "euclid-book1-dag",
+          "title": "465-Proposition Deductive Dependency DAG Anchored in Definitions, Postulates & Common Notions",
+          "capture_mode": "euclid_svg",
+          "notes": "Live codex hosted in sibling geometor/euclid and executable models in geometor/elements."
+        }
+      ],
+      "parametric_target": "Deductive prerequisite DAG and constructive proof depth metric.",
+      "cross_org_refs": ["geometor/euclid", "geometor/elements", "photon-platform/orders"],
+      "notes": "Archetype of axiomatic logical order across mathematics, architecture, and information."
+    },
+    {
+      "slug": "pappus-collection-problem-orders",
+      "title": "Mathematical Collection — Plane, Solid & Linear Problem Hierarchy",
+      "native_title": "Συναγωγή (Synagoge)",
+      "author": "Pappus of Alexandria",
+      "year": "c. 340 CE",
+      "pillar": "deductive-orders",
+      "order_kind": "deductive_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["Greek", "Latin", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/pappus/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "pappus-three-genera",
+          "title": "Classical Three-Order Classification of Geometric Problems (Plane / Solid / Linear)",
+          "capture_mode": "euclid_svg",
+          "notes": "Separates straightedge-and-compass (degree 2), conic (degree 3–4), and transcendental curves."
+        }
+      ],
+      "parametric_target": "Algebraic field-degree classifier separating plane, solid, and linear constructions.",
+      "cross_org_refs": ["geometor/pappus"],
+      "notes": "First algebraic-constructive complexity taxonomy in mathematics."
+    },
+    {
+      "slug": "hilbert-grundlagen-axioms-of-order",
+      "title": "Foundations of Geometry — Five Axiom Groups Including Axioms of Order",
+      "native_title": "Grundlagen der Geometrie",
+      "author": "David Hilbert (after Moritz Pasch)",
+      "year": "1899",
+      "pillar": "deductive-orders",
+      "order_kind": "deductive_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["German", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/hilbert/",
+        "https://archive.org/details/foundationsofgeo00hilb"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "hilbert-pasch-order-axiom",
+          "title": "Axiom Group II (Anordnung / Order) & Pasch's Axiom on Planar Separation",
+          "capture_mode": "euclid_svg",
+          "notes": "Formalizes betweenness (A * B * C) omitted silently by Euclid."
+        }
+      ],
+      "parametric_target": "Exact symbolic betweenness and sidedness predicates in geometor.model.",
+      "cross_org_refs": ["geometor/hilbert", "geometor/pasch"],
+      "notes": "Makes linear and planar order an explicit formal axiom group."
+    },
+    {
+      "slug": "nicomachus-ten-means",
+      "title": "Introduction to Arithmetic — Ten Classical Ratios & Means",
+      "native_title": "Ἀριθμητικὴ εἰσαγωγή",
+      "author": "Nicomachus of Gerasa",
+      "year": "c. 100 CE",
+      "pillar": "proportional-orders",
+      "order_kind": "harmonic_proportion",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["Greek", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/nicomachus/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "nicomachus-proportion-table",
+          "title": "Arithmetic, Geometric, Harmonic & Seven Subcontrary Means",
+          "capture_mode": "euclid_svg",
+          "notes": "Mathematical root of Alberti's concinnitas and Palladio's room proportions."
+        }
+      ],
+      "parametric_target": "Exact SymPy generator for the ten Pythagorean/Nicomachean means.",
+      "cross_org_refs": ["geometor/nicomachus", "phiarchitect/orders"],
+      "notes": "Bridges arithmetic order directly into Renaissance architecture and musical harmony."
+    },
+    {
+      "slug": "pacioli-divina-proportione",
+      "title": "On Divine Proportion (Golden Ratio & Platonic Solids)",
+      "native_title": "De Divina Proportione",
+      "author": "Luca Pacioli (plates by Leonardo da Vinci)",
+      "year": "1509",
+      "pillar": "proportional-orders",
+      "order_kind": "harmonic_proportion",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["Italian", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/pacioli/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "pacioli-golden-polyhedra",
+          "title": "Extreme and Mean Ratio (φ) & Leonardo da Vinci's Solid/Hollow Polyhedral Plates",
+          "capture_mode": "dark_plate",
+          "notes": "Unites algebraic metallic mean σ_1 = φ with regular polyhedral geometry and architectural lettering."
+        }
+      ],
+      "parametric_target": "Exact symbolic φ = (1 + sqrt(5))/2 metallic mean and golden projectivity engine.",
+      "cross_org_refs": ["geometor/pacioli", "geometor/divine", "phiarchitect/orders"],
+      "notes": "Landmark synthesis of algebraic proportion, polyhedra, typography, and Vitruvian architecture."
+    },
+    {
+      "slug": "durer-underweysung-der-messung",
+      "title": "Four Books on Measurement (Spirals, Nets & Letter Proportions)",
+      "native_title": "Underweysung der Messung mit dem Zirckel und Richtscheyt",
+      "author": "Albrecht Dürer",
+      "year": "1525",
+      "pillar": "proportional-orders",
+      "order_kind": "drawing_treatise",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["German", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/durer/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "durer-polyhedral-nets-columns",
+          "title": "Unfolded Polyhedral Nets, Geometric Spiral Constructions & Classical Column Ratios",
+          "capture_mode": "euclid_svg",
+          "notes": "First published polyhedral nets alongside geometric architectural proportion diagrams."
+        }
+      ],
+      "parametric_target": "Compass-and-straightedge regular polygon and net proportion rules.",
+      "cross_org_refs": ["geometor/durer", "phiarchitect/orders", "geometor/polyhedra"],
+      "notes": "Direct workshop manual translating Euclidean geometry into Renaissance craft."
+    },
+    {
+      "slug": "hambidge-dynamic-symmetry",
+      "title": "The Elements of Dynamic Symmetry (Root-Rectangle Proportional Ladder)",
+      "native_title": "The Elements of Dynamic Symmetry",
+      "author": "Jay Hambidge",
+      "year": "1920 / 1926",
+      "pillar": "proportional-orders",
+      "order_kind": "harmonic_proportion",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://geometor.github.io/hambidge/",
+        "https://archive.org/details/elementsofdynami00hamb"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "hambidge-root-rectangle-ladder",
+          "title": "Straightedge-and-Compass Ladder: Square → √2 → √3 → √4 → √5 → φ",
+          "capture_mode": "euclid_svg",
+          "notes": "PILOT CONSTRUCTION: Built as an exact SymPy geometor.model DAG and rendered via geometor.explorer."
+        }
+      ],
+      "parametric_target": "100% exact SymPy geometor.model straightedge-and-compass root-rectangle & golden-section ladder.",
+      "cross_org_refs": ["geometor/hambidge", "geometor/divine", "phiarchitect/orders"],
+      "notes": "Demonstrates how compass diagonal sweeps generate an entire irrational proportional order from the unit square."
+    },
+    {
+      "slug": "metallic-means-palladian-canon",
+      "title": "Metallic Means (σ_n) & Palladian Musical Room Proportions",
+      "native_title": "Silver, Golden & Metallic Ratio Family / Palladio Book I Ch. 21",
+      "author": "Vera W. de Spinadel / Andrea Palladio",
+      "year": "1570 / 1998",
+      "pillar": "proportional-orders",
+      "order_kind": "harmonic_proportion",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English", "Italian"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "metallic-palladian-ratios",
+          "title": "Exact Quadratic Family x² - n·x - 1 = 0 Paired with Palladio's Seven Room Ratios",
+          "capture_mode": "euclid_svg",
+          "notes": "Connects exact algebraic invariants to buildable architectural room proportions."
+        }
+      ],
+      "parametric_target": "Exact SymPy metallic-mean solver and Palladian seven-room ratio validator.",
+      "cross_org_refs": ["phiarchitect/orders", "geometor/divine"],
+      "notes": "Unifies architectural harmonic canons with exact quadratic number fields."
+    },
+    {
+      "slug": "plato-timaeus-platonic-orders",
+      "title": "Timaeus — The Five Regular Polyhedral Orders",
+      "native_title": "Τίμαιος (Timaeus)",
+      "author": "Plato",
+      "year": "c. 360 BCE",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "polyhedral_hierarchy",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["Greek", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/plato/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "platonic-schlafli-five",
+          "title": "Schläfli Classification {3,3}, {4,3}, {3,4}, {5,3}, {3,5} & Angular Defect Proof",
+          "capture_mode": "euclid_svg",
+          "notes": "Exact symbolic proof of Euclid XIII.18 / Schläfli inequality 1/p + 1/q > 1/2."
+        }
+      ],
+      "parametric_target": "Exact SymPy Schläfli polyhedral & tiling classifier with symbolic angular defect.",
+      "cross_org_refs": ["geometor/plato", "geometor/polyhedra", "geometor/euclid"],
+      "notes": "Classical cosmological taxonomy grounded in exact solid-angle geometry."
+    },
+    {
+      "slug": "kepler-harmonices-mundi-congruentia",
+      "title": "The Harmony of the World — Book II: Congruence of Regular Figures & Star Polyhedra",
+      "native_title": "Harmonices Mundi Libri V (Book II)",
+      "author": "Johannes Kepler",
+      "year": "1619",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["Latin", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/kepler/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "kepler-tilings-star-solids",
+          "title": "Complete Enumeration of Planar Regular/Semiregular Tilings & Kepler Star Polyhedra",
+          "capture_mode": "euclid_svg",
+          "notes": "Bridges planar tessellation orders, solid polyhedra, and musical ratios."
+        }
+      ],
+      "parametric_target": "Exact SymPy regular tiling classifier (1/p + 1/q = 1/2) and vertex-configuration validator.",
+      "cross_org_refs": ["geometor/kepler", "geometor/polyhedra"],
+      "notes": "First systematic modern classification of plane tilings and non-convex regular polyhedra."
+    },
+    {
+      "slug": "klein-erlanger-programm-1872",
+      "title": "Erlangen Program — Comparative Review of Recent Researches in Geometry",
+      "native_title": "Vergleichende Betrachtungen über neuere geometrische Forschungen",
+      "author": "Felix Klein",
+      "year": "1872",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_order",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["German", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/klein/",
+        "https://archive.org/details/vergleichendebet00klei"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "klein-group-invariant-lattice",
+          "title": "Nested Transformation Group Hierarchy: Euclidean ⊂ Similarity ⊂ Affine ⊂ Projective ⊂ Topological",
+          "capture_mode": "euclid_svg",
+          "notes": "Master meta-classification ordering all geometries by their invariant groups."
+        }
+      ],
+      "parametric_target": "Executable Erlanger Programm hierarchy mapping each geometry to its Rational Trigonometry invariants.",
+      "cross_org_refs": ["geometor/klein", "geometor/wildberger", "photon-platform/orders"],
+      "notes": "Unified fragmented 19th-century geometries into one nested group-invariant order."
+    },
+    {
+      "slug": "coxeter-regular-polytopes",
+      "title": "Regular Polytopes & Symmetry Reflection Groups",
+      "native_title": "Regular Polytopes",
+      "author": "H. S. M. Coxeter",
+      "year": "1948",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_order",
+      "rights_status": "copyrighted_reference",
+      "stage": "stage_1_cataloged",
+      "languages": ["English"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "coxeter-dynkin-diagrams",
+          "title": "Coxeter-Dynkin Reflection Group Diagrams & Higher-Dimensional Schläfli Symbols",
+          "capture_mode": "euclid_svg",
+          "notes": "Extends Platonic and wallpaper orders to arbitrary dimension via reflection mirrors."
+        }
+      ],
+      "parametric_target": "Generalized Schläfli tuple validator and mirror-angle matrix.",
+      "cross_org_refs": ["geometor/polyhedra"],
+      "notes": "Definitive modern synthesis of symmetry groups and polytope orders."
+    },
+    {
+      "slug": "fedorov-polya-crystallographic-groups",
+      "title": "The 7 Frieze, 17 Wallpaper & 230 Space Symmetry Orders",
+      "native_title": "Symmetry of Regular Systems of Figures (1891) / Über die Analogie der Kristallsymmetrie (1924)",
+      "author": "Evgraf Fedorov & George Pólya",
+      "year": "1891 / 1924",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_order",
+      "rights_status": "public_domain",
+      "stage": "stage_1_cataloged",
+      "languages": ["Russian", "German"],
+      "archive_urls": [],
+      "drawing_plates": [
+        {
+          "plate_id": "polya-17-wallpaper-groups",
+          "title": "Complete 17 Planar Crystallographic Symmetry Plates (p1 through p6m)",
+          "capture_mode": "euclid_svg",
+          "notes": "Mathematical proof underlying Owen Jones's Grammar of Ornament plates."
+        }
+      ],
+      "parametric_target": "Symmetry-group orbifold signature catalog (7 frieze + 17 wallpaper groups).",
+      "cross_org_refs": ["phiarchitect/orders"],
+      "notes": "Exact group-theoretic classification of all periodic architectural and ornamental patterns."
+    },
+    {
+      "slug": "lemoine-geometrographie",
+      "title": "Geometrography, or the Art of Geometric Constructions",
+      "native_title": "Géométrographie, ou Art des constructions géométriques",
+      "author": "Émile Lemoine",
+      "year": "1902",
+      "pillar": "constructive-hierarchies",
+      "order_kind": "deductive_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://geometor.github.io/lemoine/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "lemoine-simplicity-symbol",
+          "title": "Constructive Complexity Formula: op(R1, R2, C1, C2, C3) Simplicity & Exactness Order",
+          "capture_mode": "table_data",
+          "notes": "Orders geometric constructions by elementary straightedge/compass operations."
+        }
+      ],
+      "parametric_target": "Lemoine simplicity-score counter over geometor.model construction DAGs.",
+      "cross_org_refs": ["geometor/lemoine", "geometor/model"],
+      "notes": "Quantitative complexity order for Euclidean constructions."
+    },
+    {
+      "slug": "thompson-on-growth-and-form",
+      "title": "On Growth and Form — Morphological Orders & Coordinate Transformations",
+      "native_title": "On Growth and Form",
+      "author": "D'Arcy Wentworth Thompson",
+      "year": "1917",
+      "pillar": "constructive-hierarchies",
+      "order_kind": "symmetry_order",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://geometor.github.io/thompson/",
+        "https://archive.org/details/ongrowthform00thom"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "thompson-transformation-grids",
+          "title": "Cartesian Coordinate Transformation Grids & Logarithmic Spiral Morphogenesis",
+          "capture_mode": "euclid_svg",
+          "notes": "Direct inspiration for phiarchitect/holonica's biological-geometric architecture."
+        }
+      ],
+      "parametric_target": "Logarithmic spiral and affine/projective coordinate-grid transformations.",
+      "cross_org_refs": ["geometor/thompson", "phiarchitect/holonica", "geometor/phyllotaxis"],
+      "notes": "Links biological morphogenesis to mathematical transformation orders."
+    },
+    {
+      "slug": "geometor-levels-field-towers",
+      "title": "GEOMETOR Levels & Trees — Generation-Depth Constructive Field Towers",
+      "native_title": "GEOMETOR Constructive Levels (Q ⊂ Q(√2) ⊂ Q(√3) ⊂ Q(φ) ...)",
+      "author": "phi ARCHITECT • GEOMETOR",
+      "year": "2024–2026",
+      "pillar": "constructive-hierarchies",
+      "order_kind": "deductive_order",
+      "rights_status": "open_standard",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["English"],
+      "archive_urls": [
+        "https://geometor.github.io/levels/",
+        "https://geometor.github.io/trees/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "geometor-generation-ancestry",
+          "title": "Exact Constructive Ancestry Tree from Two Seed Points (0,0) and (1,0)",
+          "capture_mode": "euclid_svg",
+          "notes": "Native GEOMETOR taxonomy ordering every constructed point by generation depth and algebraic field."
+        }
+      ],
+      "parametric_target": "Exact algebraic field-tower tracker on geometor.model constructions.",
+      "cross_org_refs": ["geometor/levels", "geometor/trees", "geometor/model"],
+      "notes": "Orders straightedge-and-compass geometry natively by constructive depth and number field."
+    }
+  ]
+}
