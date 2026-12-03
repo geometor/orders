@@ -1,0 +1,589 @@
+src.geometor.orders
+===================
+
+.. py:module:: src.geometor.orders
+
+.. autoapi-nested-parse::
+
+   Exact symbolic mathematical, proportional, polyhedral, and symmetry orders for GEOMETOR.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/geometor/orders/__main__/index
+   /modules/api/src/geometor/orders/app/index
+   /modules/api/src/geometor/orders/catalog/index
+   /modules/api/src/geometor/orders/harvester/index
+   /modules/api/src/geometor/orders/parametric/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.orders.DEFAULT_SHELF_PATH
+   src.geometor.orders.ERLANGER_HIERARCHY
+   src.geometor.orders.PALLADIAN_ROOM_RATIOS
+   src.geometor.orders.__version__
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.orders.DrawingPlateSpec
+   src.geometor.orders.ImprintMeta
+   src.geometor.orders.OrderWork
+   src.geometor.orders.PillarSpec
+   src.geometor.orders.ShelfCatalog
+   src.geometor.orders.MirrorRecord
+   src.geometor.orders.ErlangerLevel
+   src.geometor.orders.MetallicOrder
+   src.geometor.orders.PalladianRatio
+   src.geometor.orders.SchlafliClassification
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.orders.load_shelf
+   src.geometor.orders.harvest_work
+   src.geometor.orders.load_provenance
+   src.geometor.orders.plan_harvest
+   src.geometor.orders.build_dynamic_symmetry_model
+   src.geometor.orders.classify_schlafli
+   src.geometor.orders.metallic_mean
+   src.geometor.orders.quadrance_exact
+   src.geometor.orders.render_dynamic_symmetry_svg
+
+
+Package Contents
+----------------
+
+.. py:data:: DEFAULT_SHELF_PATH
+
+.. py:class:: DrawingPlateSpec
+
+   Primary diagram, geometric figure, or taxonomic plate targeted for capture.
+
+
+   .. py:attribute:: plate_id
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: capture_mode
+      :type:  str
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+.. py:class:: ImprintMeta
+
+   Identity metadata for an organization's Orders shelf.
+
+
+   .. py:attribute:: org
+      :type:  str
+
+
+   .. py:attribute:: repo
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: domain
+      :type:  str
+
+
+   .. py:attribute:: protocol_version
+      :type:  str
+      :value: '1.0'
+
+
+
+.. py:class:: OrderWork
+
+   Catalog entry for a classic mathematical, geometric, or symmetry order treatise.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: native_title
+      :type:  str
+
+
+   .. py:attribute:: author
+      :type:  str
+
+
+   .. py:attribute:: year
+      :type:  str
+
+
+   .. py:attribute:: pillar
+      :type:  str
+
+
+   .. py:attribute:: order_kind
+      :type:  str
+
+
+   .. py:attribute:: rights_status
+      :type:  str
+
+
+   .. py:attribute:: stage
+      :type:  str
+
+
+   .. py:attribute:: languages
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: archive_urls
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: drawing_plates
+      :type:  tuple[DrawingPlateSpec, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: parametric_target
+      :type:  str
+      :value: ''
+
+
+
+   .. py:attribute:: cross_org_refs
+      :type:  tuple[str, ...]
+      :value: ()
+
+
+
+   .. py:attribute:: notes
+      :type:  str
+      :value: ''
+
+
+
+   .. py:property:: harvestable
+      :type: bool
+
+
+      Return whether primary scans or open specifications may be mirrored automatically.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize this work entry to a JSON-compatible dictionary.
+
+      :returns: Dictionary representation of the work record.
+
+
+
+.. py:class:: PillarSpec
+
+   Thematic pillar grouping related mathematical and geometric order canons.
+
+
+   .. py:attribute:: key
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: subtitle
+      :type:  str
+
+
+   .. py:attribute:: accent
+      :type:  str
+
+
+.. py:class:: ShelfCatalog
+
+   Complete typed catalog loaded from ``resources/shelf.json``.
+
+
+   .. py:attribute:: imprint
+      :type:  ImprintMeta
+
+
+   .. py:attribute:: pillars
+      :type:  dict[str, PillarSpec]
+
+
+   .. py:attribute:: stages
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: works
+      :type:  tuple[OrderWork, ...]
+      :value: ()
+
+
+
+   .. py:method:: by_pillar(pillar_key: str) -> tuple[OrderWork, ...]
+
+      Filter works belonging to a specific pillar key.
+
+      :param pillar_key: Canonical pillar slug from :attr:`pillars`.
+
+      :returns: Tuple of matching :class:`OrderWork` entries.
+
+
+
+   .. py:method:: get(slug: str) -> OrderWork | None
+
+      Look up a single work by its unique slug.
+
+      :param slug: Kebab-case work identifier.
+
+      :returns: Matching :class:`OrderWork`, or ``None`` if absent.
+
+
+
+   .. py:method:: all_plates() -> tuple[tuple[OrderWork, DrawingPlateSpec], ...]
+
+      Return every registered diagram plate paired with its parent work.
+
+      :returns: Tuple of ``(OrderWork, DrawingPlateSpec)`` pairs across the shelf.
+
+
+
+   .. py:method:: summary() -> dict[str, Any]
+
+      Compute machine-readable readiness and coverage metrics for the shelf.
+
+      :returns: Summary dictionary with work, plate, pillar, rights, and stage counts.
+
+
+
+.. py:function:: load_shelf(path: pathlib.Path = DEFAULT_SHELF_PATH) -> ShelfCatalog
+
+   Load and validate a GEOMETOR Orders shelf manifest from JSON.
+
+   :param path: Filesystem path to ``shelf.json``.
+
+   :returns: Validated :class:`ShelfCatalog` instance.
+
+   :raises ValueError: If a work references an unknown pillar or lifecycle stage.
+
+
+.. py:class:: MirrorRecord
+
+   Verified download provenance entry persisted in ``resources/provenance.json``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: url
+      :type:  str
+
+
+   .. py:attribute:: mirror_rel
+      :type:  str
+
+
+   .. py:attribute:: sha256
+      :type:  str
+
+
+   .. py:attribute:: size_bytes
+      :type:  int
+
+
+   .. py:attribute:: content_type
+      :type:  str
+
+
+   .. py:attribute:: fetched_utc
+      :type:  str
+
+
+.. py:function:: harvest_work(slug: str, shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, mirror_dir: pathlib.Path = _DEFAULT_MIRROR_DIR, provenance_path: pathlib.Path = _DEFAULT_PROVENANCE_PATH, timeout_s: int = 30) -> list[MirrorRecord]
+
+   Download public-domain or open-standard archival sources for a work with SHA-256 tracking.
+
+   :param slug: Canonical work slug in ``shelf.json``.
+   :param shelf_path: Path to ``shelf.json``.
+   :param mirror_dir: Git-ignored mirror storage root.
+   :param provenance_path: Tracked JSON ledger path.
+   :param timeout_s: HTTP request timeout in seconds.
+
+   :returns: List of newly recorded :class:`MirrorRecord` items.
+
+   :raises ValueError: If the slug is unknown or not cleared for automated harvesting.
+
+
+.. py:function:: load_provenance(path: pathlib.Path = _DEFAULT_PROVENANCE_PATH) -> list[MirrorRecord]
+
+   Read verified mirror records from ``resources/provenance.json``.
+
+   :param path: Path to provenance ledger JSON.
+
+   :returns: List of recorded :class:`MirrorRecord` entries.
+
+
+.. py:function:: plan_harvest(shelf_path: pathlib.Path = DEFAULT_SHELF_PATH, slug: str | None = None) -> list[dict[str, object]]
+
+   Build an offline dry-run acquisition manifest respecting copyright policy.
+
+   :param shelf_path: Path to ``resources/shelf.json``.
+   :param slug: Optional single work slug filter.
+
+   :returns: List of harvest plan entries detailing allowed public-domain/open targets.
+
+
+.. py:data:: ERLANGER_HIERARCHY
+   :type:  tuple[ErlangerLevel, ...]
+
+.. py:data:: PALLADIAN_ROOM_RATIOS
+   :type:  tuple[PalladianRatio, ...]
+
+.. py:class:: ErlangerLevel
+
+   One rung in Felix Klein's 1872 *Erlanger Programm* transformation hierarchy.
+
+
+   .. py:attribute:: rank
+      :type:  int
+
+
+   .. py:attribute:: geometry
+      :type:  str
+
+
+   .. py:attribute:: transformation_group
+      :type:  str
+
+
+   .. py:attribute:: rational_invariants
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: classical_witness
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize Erlanger hierarchy level to a JSON-compatible dictionary.
+
+      :returns: Dictionary containing group, invariants, and classical witness.
+
+
+
+.. py:class:: MetallicOrder
+
+   Exact symbolic metallic mean satisfying ``x**2 - n*x - 1 = 0``.
+
+
+   .. py:attribute:: index
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: exact_expr
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: minimal_polynomial
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: continued_fraction_period
+      :type:  int
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize metallic mean descriptor to JSON-compatible strings.
+
+      :returns: Dictionary with exact SymPy string and decimal reference approximation.
+
+
+
+.. py:class:: PalladianRatio
+
+   Canonical room proportion from Palladio's *I quattro libri* (Book I, Ch. 21).
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: length
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: musical_interval
+      :type:  str
+
+
+   .. py:attribute:: algebraic_field
+      :type:  str
+
+
+   .. py:property:: ratio
+      :type: sympy.Expr
+
+
+      Exact symbolic aspect ratio ``length / width``.
+
+
+   .. py:method:: to_dict() -> dict[str, str]
+
+      Serialize Palladian ratio descriptor to JSON-compatible strings.
+
+      :returns: Dictionary with exact ratio and harmonic metadata.
+
+
+
+.. py:class:: SchlafliClassification
+
+   Exact symbolic classification of a regular Schläfli symbol ``{p, q}``.
+
+
+   .. py:attribute:: p
+      :type:  int
+
+
+   .. py:attribute:: q
+      :type:  int
+
+
+   .. py:attribute:: regime
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: vertex_angle_sum
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: angular_defect
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: schlafli_sum
+      :type:  sympy.Rational
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize Schläfli classification record with exact symbolic strings.
+
+      :returns: Dictionary describing regime, defect, and symbolic sum ``1/p + 1/q``.
+
+
+
+.. py:function:: build_dynamic_symmetry_model() -> geometor.model.Model
+
+   Construct the Dynamic Symmetry root-rectangle & golden-section ladder in ``geometor.model``.
+
+   Uses pure straightedge-and-compass targeted intersections (``auto_intersect=False``)
+   over exact SymPy algebra to construct the unit square followed by exact root rectangles
+   ``sqrt(2)``, ``sqrt(3)``, ``sqrt(4) = 2``, ``sqrt(5)``, and the Golden Rectangle ``phi``.
+
+   :returns: Verified exact :class:`geometor.model.Model` instance.
+
+
+.. py:function:: classify_schlafli(p: int, q: int) -> SchlafliClassification
+
+   Classify regular Schläfli symbol ``{p, q}`` via exact symbolic angular defect.
+
+   Uses ``1/p + 1/q`` against ``1/2`` to separate the 5 Platonic spherical orders
+   (``> 1/2``), the 3 Euclidean plane tilings (``= 1/2``), and hyperbolic tessellations
+   (``< 1/2``).
+
+   :param p: Number of edges per regular polygon face (``p >= 3``).
+   :param q: Number of faces meeting at each vertex (``q >= 3``).
+
+   :returns: Exact :class:`SchlafliClassification` record.
+
+   :raises ValueError: If ``p < 3`` or ``q < 3``.
+
+
+.. py:function:: metallic_mean(n: int) -> MetallicOrder
+
+   Compute the exact symbolic ``n``-th metallic mean ``(n + sqrt(n**2 + 4)) / 2``.
+
+   :param n: Positive integer index (``1`` = Golden, ``2`` = Silver, ``3`` = Bronze, ...).
+
+   :returns: Exact :class:`MetallicOrder` descriptor.
+
+   :raises ValueError: If ``n < 1``.
+
+
+.. py:function:: quadrance_exact(pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point) -> sympy.Expr
+
+   Compute exact Rational Trigonometry quadrance ``Q(A, B) = dx**2 + dy**2``.
+
+   :param pt_a: Exact SymPy 2D point.
+   :param pt_b: Exact SymPy 2D point.
+
+   :returns: Simplified exact symbolic quadrance expression.
+
+
+.. py:function:: render_dynamic_symmetry_svg() -> str
+
+   Render the exact ``geometor.model`` Dynamic Symmetry ladder via ``geometor.explorer``.
+
+   :returns: XML-valid interactive GEOMETOR SVG string.
+
+
+.. py:data:: __version__
+   :value: '0.1.0'
+
+

@@ -1,0 +1,254 @@
+src.geometor.orders.parametric
+==============================
+
+.. py:module:: src.geometor.orders.parametric
+
+.. autoapi-nested-parse::
+
+   Exact symbolic mathematical, proportional, polyhedral, and symmetry order engines.
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.geometor.orders.parametric.PALLADIAN_ROOM_RATIOS
+   src.geometor.orders.parametric.ERLANGER_HIERARCHY
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.geometor.orders.parametric.MetallicOrder
+   src.geometor.orders.parametric.PalladianRatio
+   src.geometor.orders.parametric.SchlafliClassification
+   src.geometor.orders.parametric.ErlangerLevel
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.orders.parametric.metallic_mean
+   src.geometor.orders.parametric.classify_schlafli
+   src.geometor.orders.parametric.quadrance_exact
+   src.geometor.orders.parametric.build_dynamic_symmetry_model
+   src.geometor.orders.parametric.render_dynamic_symmetry_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: MetallicOrder
+
+   Exact symbolic metallic mean satisfying ``x**2 - n*x - 1 = 0``.
+
+
+   .. py:attribute:: index
+      :type:  int
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: exact_expr
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: minimal_polynomial
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: continued_fraction_period
+      :type:  int
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize metallic mean descriptor to JSON-compatible strings.
+
+      :returns: Dictionary with exact SymPy string and decimal reference approximation.
+
+
+
+.. py:class:: PalladianRatio
+
+   Canonical room proportion from Palladio's *I quattro libri* (Book I, Ch. 21).
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: width
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: length
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: musical_interval
+      :type:  str
+
+
+   .. py:attribute:: algebraic_field
+      :type:  str
+
+
+   .. py:property:: ratio
+      :type: sympy.Expr
+
+
+      Exact symbolic aspect ratio ``length / width``.
+
+
+   .. py:method:: to_dict() -> dict[str, str]
+
+      Serialize Palladian ratio descriptor to JSON-compatible strings.
+
+      :returns: Dictionary with exact ratio and harmonic metadata.
+
+
+
+.. py:class:: SchlafliClassification
+
+   Exact symbolic classification of a regular Schläfli symbol ``{p, q}``.
+
+
+   .. py:attribute:: p
+      :type:  int
+
+
+   .. py:attribute:: q
+      :type:  int
+
+
+   .. py:attribute:: regime
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: vertex_angle_sum
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: angular_defect
+      :type:  sympy.Expr
+
+
+   .. py:attribute:: schlafli_sum
+      :type:  sympy.Rational
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize Schläfli classification record with exact symbolic strings.
+
+      :returns: Dictionary describing regime, defect, and symbolic sum ``1/p + 1/q``.
+
+
+
+.. py:class:: ErlangerLevel
+
+   One rung in Felix Klein's 1872 *Erlanger Programm* transformation hierarchy.
+
+
+   .. py:attribute:: rank
+      :type:  int
+
+
+   .. py:attribute:: geometry
+      :type:  str
+
+
+   .. py:attribute:: transformation_group
+      :type:  str
+
+
+   .. py:attribute:: rational_invariants
+      :type:  tuple[str, ...]
+
+
+   .. py:attribute:: classical_witness
+      :type:  str
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize Erlanger hierarchy level to a JSON-compatible dictionary.
+
+      :returns: Dictionary containing group, invariants, and classical witness.
+
+
+
+.. py:data:: PALLADIAN_ROOM_RATIOS
+   :type:  tuple[PalladianRatio, ...]
+
+.. py:data:: ERLANGER_HIERARCHY
+   :type:  tuple[ErlangerLevel, ...]
+
+.. py:function:: metallic_mean(n: int) -> MetallicOrder
+
+   Compute the exact symbolic ``n``-th metallic mean ``(n + sqrt(n**2 + 4)) / 2``.
+
+   :param n: Positive integer index (``1`` = Golden, ``2`` = Silver, ``3`` = Bronze, ...).
+
+   :returns: Exact :class:`MetallicOrder` descriptor.
+
+   :raises ValueError: If ``n < 1``.
+
+
+.. py:function:: classify_schlafli(p: int, q: int) -> SchlafliClassification
+
+   Classify regular Schläfli symbol ``{p, q}`` via exact symbolic angular defect.
+
+   Uses ``1/p + 1/q`` against ``1/2`` to separate the 5 Platonic spherical orders
+   (``> 1/2``), the 3 Euclidean plane tilings (``= 1/2``), and hyperbolic tessellations
+   (``< 1/2``).
+
+   :param p: Number of edges per regular polygon face (``p >= 3``).
+   :param q: Number of faces meeting at each vertex (``q >= 3``).
+
+   :returns: Exact :class:`SchlafliClassification` record.
+
+   :raises ValueError: If ``p < 3`` or ``q < 3``.
+
+
+.. py:function:: quadrance_exact(pt_a: sympy.geometry.Point, pt_b: sympy.geometry.Point) -> sympy.Expr
+
+   Compute exact Rational Trigonometry quadrance ``Q(A, B) = dx**2 + dy**2``.
+
+   :param pt_a: Exact SymPy 2D point.
+   :param pt_b: Exact SymPy 2D point.
+
+   :returns: Simplified exact symbolic quadrance expression.
+
+
+.. py:function:: build_dynamic_symmetry_model() -> geometor.model.Model
+
+   Construct the Dynamic Symmetry root-rectangle & golden-section ladder in ``geometor.model``.
+
+   Uses pure straightedge-and-compass targeted intersections (``auto_intersect=False``)
+   over exact SymPy algebra to construct the unit square followed by exact root rectangles
+   ``sqrt(2)``, ``sqrt(3)``, ``sqrt(4) = 2``, ``sqrt(5)``, and the Golden Rectangle ``phi``.
+
+   :returns: Verified exact :class:`geometor.model.Model` instance.
+
+
+.. py:function:: render_dynamic_symmetry_svg() -> str
+
+   Render the exact ``geometor.model`` Dynamic Symmetry ladder via ``geometor.explorer``.
+
+   :returns: XML-valid interactive GEOMETOR SVG string.
+
+

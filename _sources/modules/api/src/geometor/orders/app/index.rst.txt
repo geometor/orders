@@ -1,0 +1,39 @@
+src.geometor.orders.app
+=======================
+
+.. py:module:: src.geometor.orders.app
+
+.. autoapi-nested-parse::
+
+   CLI entrypoint for querying geometor/orders shelf and exact symbolic engines.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.geometor.orders.app.build_parser
+   src.geometor.orders.app.run
+
+
+Module Contents
+---------------
+
+.. py:function:: build_parser() -> argparse.ArgumentParser
+
+   Create the argument parser for the ``geometor-orders`` CLI.
+
+   :returns: Configured :class:`argparse.ArgumentParser`.
+
+
+.. py:function:: run(argv: list[str] | None = None) -> int
+
+   Execute the ``geometor-orders`` CLI command.
+
+   :param argv: Optional command-line arguments list.
+
+   :returns: POSIX exit status code (``0`` on success).
+
+
