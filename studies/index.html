@@ -11,11 +11,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <link rel="canonical" href="https://geometor.github.io/orders/studies/" />
-  <meta name="description" content="geometor.orders.build_dynamic_symmetry_model() constructs the canonical root-rectangle progression and golden rectangle purely by compass-and-straightedge targeted intersections from the unit…" />
+  <meta name="description" content="Four executable SymPy &amp; GEOMETOR studies verifying root-rectangle dynamic symmetry, quadratic metallic means, Schläfli angular defects, and Klein’s 1872 transformation group lattice." />
   <meta property="og:site_name" content="GEOMETOR" />
   <meta property="og:type" content="article" />
   <meta property="og:title" content="Exact Symbolic Studies &amp; Geometric Proofs — Geometric Orders • GEOMETOR" />
-  <meta property="og:description" content="geometor.orders.build_dynamic_symmetry_model() constructs the canonical root-rectangle progression and golden rectangle purely by compass-and-straightedge targeted intersections from the unit…" />
+  <meta property="og:description" content="Four executable SymPy &amp; GEOMETOR studies verifying root-rectangle dynamic symmetry, quadratic metallic means, Schläfli angular defects, and Klein’s 1872 transformation group lattice." />
   <meta property="og:url" content="https://geometor.github.io/orders/studies/" />
   <meta property="og:image" content="https://geometor.github.io/orders/_static/logo.png" />
   <meta property="og:image:type" content="image/png" />
@@ -24,7 +24,7 @@
   <meta property="og:image:alt" content="Geometric Orders — GEOMETOR" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Exact Symbolic Studies &amp; Geometric Proofs — Geometric Orders • GEOMETOR" />
-  <meta name="twitter:description" content="geometor.orders.build_dynamic_symmetry_model() constructs the canonical root-rectangle progression and golden rectangle purely by compass-and-straightedge targeted intersections from the unit…" />
+  <meta name="twitter:description" content="Four executable SymPy &amp; GEOMETOR studies verifying root-rectangle dynamic symmetry, quadratic metallic means, Schläfli angular defects, and Klein’s 1872 transformation group lattice." />
   <meta name="twitter:image" content="https://geometor.github.io/orders/_static/logo.png" />
   <meta name="twitter:image:alt" content="Geometric Orders — GEOMETOR" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -89,116 +89,353 @@
         </div>
         <div class="book-header-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../canon/constructive-hierarchies.html" title="Constructive Hierarchies">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../canon/constructive-hierarchies/geometor-levels-field-towers.html" title="GEOMETOR Levels &amp; Trees — Generation-Depth Constructive Field Towers">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../usage/index.html" title="Usage"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="dynamic-symmetry-ladder/index.html" title="Dynamic Symmetry Straightedge-and-Compass Ladder"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </header>
       <div class="content body book-content" role="main">
         <section class="level-1" id="exact-symbolic-studies-geometric-proofs">
         <h1>Exact Symbolic Studies &amp; Geometric Proofs<a class="headerlink" href="#exact-symbolic-studies-geometric-proofs" title="Link to this heading">¶</a></h1>
-        <p class="rubric">Dynamic Symmetry Ladder, Metallic Means, Schläfli Polyhedra &amp; Klein’s Erlanger Programm</p>
-        <section class="level-2" id="dynamic-symmetry-straightedge-and-compass-ladder">
-        <h2>Dynamic Symmetry Straightedge-and-Compass Ladder<a class="headerlink" href="#dynamic-symmetry-straightedge-and-compass-ladder" title="Link to this heading">¶</a></h2>
-        <p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.orders.build_dynamic_symmetry_model()</span></code> constructs the canonical root-rectangle progression and golden rectangle purely by compass-and-straightedge targeted intersections from the unit square <code class="docutils literal notranslate"><span class="pre">O(0,0),</span> <span class="pre">A(1,0),</span> <span class="pre">B(1,1),</span> <span class="pre">C(0,1)</span></code>:</p>
-        <ul class="simple">
-        <li><p><code class="docutils literal notranslate"><span class="pre">Q(O,</span> <span class="pre">A)</span> <span class="pre">=</span> <span class="pre">1</span></code> (Unit Square)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">Q(O,</span> <span class="pre">R2)</span> <span class="pre">=</span> <span class="pre">2</span></code> (<code class="docutils literal notranslate"><span class="pre">R2</span> <span class="pre">=</span> <span class="pre">(√2,</span> <span class="pre">0)</span></code> — Palladian Diagonal Square)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">Q(O,</span> <span class="pre">R3)</span> <span class="pre">=</span> <span class="pre">3</span></code> (<code class="docutils literal notranslate"><span class="pre">R3</span> <span class="pre">=</span> <span class="pre">(√3,</span> <span class="pre">0)</span></code> — Vesica / Hexagonal Order)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">Q(O,</span> <span class="pre">R4)</span> <span class="pre">=</span> <span class="pre">4</span></code> (<code class="docutils literal notranslate"><span class="pre">R4</span> <span class="pre">=</span> <span class="pre">(2,</span> <span class="pre">0)</span></code> — Double Square / Octave)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">Q(O,</span> <span class="pre">R5)</span> <span class="pre">=</span> <span class="pre">5</span></code> (<code class="docutils literal notranslate"><span class="pre">R5</span> <span class="pre">=</span> <span class="pre">(√5,</span> <span class="pre">0)</span></code> — Root-5 Dynamic Symmetry)</p></li>
-        <li><p><code class="docutils literal notranslate"><span class="pre">P1</span> <span class="pre">=</span> <span class="pre">((1</span> <span class="pre">+</span> <span class="pre">√5)/2,</span> <span class="pre">0)</span></code> (Golden Section <code class="docutils literal notranslate"><span class="pre">φ</span> <span class="pre">=</span> <span class="pre">σ_1</span></code> from midpoint <code class="docutils literal notranslate"><span class="pre">M(1/2,</span> <span class="pre">0)</span></code>)</p></li>
-        </ul>
-        <figure class="align-center" id="id1">
-        <img alt="Exact Symbolic Dynamic Symmetry Ladder rendered by geometor.explorer" src="../_images/dynamic_symmetry_orders.svg" />
-        <figcaption>
-        <p><span class="caption-text">Rendered directly from <code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.orders.render_dynamic_symmetry_svg()</span></code> using <code class="docutils literal notranslate"><span class="pre">geometor.explorer.render.render_model_svg</span></code>.</span><a class="headerlink" href="#id1" title="Link to this image">¶</a></p>
-        </figcaption>
-        </figure>
-        </section>
-        <section class="level-2" id="metallic-means-palladian-room-ratios">
-        <h2>Metallic Means &amp; Palladian Room Ratios<a class="headerlink" href="#metallic-means-palladian-room-ratios" title="Link to this heading">¶</a></h2>
-        <p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.orders.metallic_mean()</span></code> generates the exact quadratic family satisfying <code class="docutils literal notranslate"><span class="pre">x²</span> <span class="pre">-</span> <span class="pre">n·x</span> <span class="pre">-</span> <span class="pre">1</span> <span class="pre">=</span> <span class="pre">0</span></code> (Golden <code class="docutils literal notranslate"><span class="pre">σ_1</span> <span class="pre">=</span> <span class="pre">(1</span> <span class="pre">+</span> <span class="pre">√5)/2</span></code>, Silver <code class="docutils literal notranslate"><span class="pre">σ_2</span> <span class="pre">=</span> <span class="pre">1</span> <span class="pre">+</span> <span class="pre">√2</span></code>, Bronze <code class="docutils literal notranslate"><span class="pre">σ_3</span> <span class="pre">=</span> <span class="pre">(3</span> <span class="pre">+</span> <span class="pre">√13)/2</span></code>), paired with Palladio’s Book I Ch. 21 room proportions in <code class="xref py py-data docutils literal notranslate"><span class="pre">geometor.orders.PALLADIAN_ROOM_RATIOS</span></code>.</p>
-        </section>
-        <section class="level-2" id="schlafli-polyhedral-tiling-classification">
-        <h2>Schläfli Polyhedral &amp; Tiling Classification<a class="headerlink" href="#schlafli-polyhedral-tiling-classification" title="Link to this heading">¶</a></h2>
-        <p><code class="xref py py-func docutils literal notranslate"><span class="pre">geometor.orders.classify_schlafli()</span></code> evaluates <code class="docutils literal notranslate"><span class="pre">1/p</span> <span class="pre">+</span> <span class="pre">1/q</span></code> and exact angular defect <code class="docutils literal notranslate"><span class="pre">2π</span> <span class="pre">-</span> <span class="pre">q(p-2)π/p</span></code> symbolically:</p>
-        <ul class="simple">
-        <li><p><strong>Spherical / Platonic Orders</strong> (<code class="docutils literal notranslate"><span class="pre">1/p</span> <span class="pre">+</span> <span class="pre">1/q</span> <span class="pre">&gt;</span> <span class="pre">1/2</span></code>, positive defect): <code class="docutils literal notranslate"><span class="pre">{3,3}</span></code> Tetrahedron, <code class="docutils literal notranslate"><span class="pre">{4,3}</span></code> Cube, <code class="docutils literal notranslate"><span class="pre">{3,4}</span></code> Octahedron, <code class="docutils literal notranslate"><span class="pre">{5,3}</span></code> Dodecahedron, <code class="docutils literal notranslate"><span class="pre">{3,5}</span></code> Icosahedron.</p></li>
-        <li><p><strong>Euclidean Plane Tilings</strong> (<code class="docutils literal notranslate"><span class="pre">1/p</span> <span class="pre">+</span> <span class="pre">1/q</span> <span class="pre">=</span> <span class="pre">1/2</span></code>, zero defect): <code class="docutils literal notranslate"><span class="pre">{3,6}</span></code> Triangular, <code class="docutils literal notranslate"><span class="pre">{4,4}</span></code> Square, <code class="docutils literal notranslate"><span class="pre">{6,3}</span></code> Hexagonal.</p></li>
-        <li><p><strong>Hyperbolic Tessellations</strong> (<code class="docutils literal notranslate"><span class="pre">1/p</span> <span class="pre">+</span> <span class="pre">1/q</span> <span class="pre">&lt;</span> <span class="pre">1/2</span></code>, negative defect): Infinite hyperbolic orders such as <code class="docutils literal notranslate"><span class="pre">{5,4}</span></code>, <code class="docutils literal notranslate"><span class="pre">{7,3}</span></code>, <code class="docutils literal notranslate"><span class="pre">{4,5}</span></code>.</p></li>
-        </ul>
-        </section>
-        <section class="level-2" id="klein-s-erlanger-programm-invariant-hierarchy-1872">
-        <h2>Klein’s <em>Erlanger Programm</em> Invariant Hierarchy (1872)<a class="headerlink" href="#klein-s-erlanger-programm-invariant-hierarchy-1872" title="Link to this heading">¶</a></h2>
-        <table class="docutils align-default">
-        <colgroup>
-        <col style="width: 8.0%" />
-        <col style="width: 22.0%" />
-        <col style="width: 26.0%" />
-        <col style="width: 26.0%" />
-        <col style="width: 18.0%" />
-        </colgroup>
-        <thead>
-        <tr class="row-odd"><th class="head"><p>Rank</p></th>
-        <th class="head"><p>Geometry</p></th>
-        <th class="head"><p>Transformation Group</p></th>
-        <th class="head"><p>Rational Invariants</p></th>
-        <th class="head"><p>Classical Witness</p></th>
-        </tr>
-        </thead>
-        <tbody>
-        <tr class="row-even"><td><p>1</p></td>
-        <td><p>Euclidean (Metric)</p></td>
-        <td><p>Isometries <code class="docutils literal notranslate"><span class="pre">E(n)</span></code></p></td>
-        <td><p>Quadrance <code class="docutils literal notranslate"><span class="pre">Q</span></code>, Spread <code class="docutils literal notranslate"><span class="pre">s</span></code>, area</p></td>
-        <td><p>Euclid I–IV, Vignola</p></td>
-        </tr>
-        <tr class="row-odd"><td><p>2</p></td>
-        <td><p>Similarity</p></td>
-        <td><p>Similarities <code class="docutils literal notranslate"><span class="pre">Sim(n)</span></code></p></td>
-        <td><p>Spread <code class="docutils literal notranslate"><span class="pre">s</span></code>, ratio <code class="docutils literal notranslate"><span class="pre">Q1/Q2</span></code>, <code class="docutils literal notranslate"><span class="pre">σ_n</span></code></p></td>
-        <td><p>Euclid VI, Hambidge</p></td>
-        </tr>
-        <tr class="row-even"><td><p>3</p></td>
-        <td><p>Affine</p></td>
-        <td><p>Affine Group <code class="docutils literal notranslate"><span class="pre">Aff(n)</span></code></p></td>
-        <td><p>Parallelism (<code class="docutils literal notranslate"><span class="pre">s=0</span></code>), parallel ratios</p></td>
-        <td><p>Euler, D’Arcy Thompson</p></td>
-        </tr>
-        <tr class="row-odd"><td><p>4</p></td>
-        <td><p>Projective</p></td>
-        <td><p><code class="docutils literal notranslate"><span class="pre">PGL(n+1)</span></code></p></td>
-        <td><p>Incidence, cross-ratio <code class="docutils literal notranslate"><span class="pre">(A,B;C,D)</span></code></p></td>
-        <td><p>Pappus, Pascal, <code class="docutils literal notranslate"><span class="pre">divine</span></code></p></td>
-        </tr>
-        <tr class="row-even"><td><p>5</p></td>
-        <td><p>Topology</p></td>
-        <td><p>Homeomorphisms <code class="docutils literal notranslate"><span class="pre">Homeo(X)</span></code></p></td>
-        <td><p>Connectedness, <code class="docutils literal notranslate"><span class="pre">V</span> <span class="pre">-</span> <span class="pre">E</span> <span class="pre">+</span> <span class="pre">F</span></code>, genus</p></td>
-        <td><p>Euler, Poincaré</p></td>
-        </tr>
-        </tbody>
-        </table>
-        </section>
-        </section>
+        <p class="rubric">Dynamic Symmetry Ladder · Metallic Means · Schläfli Polyhedra · Klein’s Erlanger Programm</p>
+        <p>Four executable SymPy &amp; GEOMETOR studies verifying root-rectangle dynamic symmetry, quadratic metallic means, Schläfli angular defects, and Klein’s 1872 transformation group lattice. Browse each focused study below:</p>
+            <section class="collection  ">
+        <article class="card excerpt"
+                 data-card-id="studies/dynamic-symmetry-ladder/index"
+                 data-card-type="article"
+                 data-title="Dynamic Symmetry Straightedge-and-Compass Ladder"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Dynamic Symmetry Straightedge-and-Compass Ladder Constructs the root-rectangle progression and golden section purely via targeted compass-and-straightedge intersections from the unit square in exact SymPy algebra.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="dynamic-symmetry-ladder/index.html" aria-label="Dynamic Symmetry Straightedge-and-Compass Ladder">
+                <svg class="euclid-graphic euclid-thumbnail geometor-svg" xmlns="http://www.w3.org/2000/svg" viewBox="-0.45 -0.55 3.15 2.1" data-initial-viewbox="-0.45 -0.55 3.15 2.1" data-coord-space="math" data-graphic-id="dynamic-symmetry-orders" width="600" height="400">
+          <defs>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="var(--geom-polygon-stroke, #36c9)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="rgba(51, 102, 204, 0.25)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="var(--geom-section-active, #36c9)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="rgba(255, 215, 0, 0.25)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="var(--geom-golden, gold)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="#cc6"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="var(--geom-segment, #90ee90)"/></marker>
+            <marker viewBox="0 0 6 6" refX="3" refY="3" markerWidth="0.07481" markerHeight="0.07481" markerUnits="userSpaceOnUse" orient="auto-start-reverse" data-geom-dot-marker="1"><circle cx="3" cy="3" r="3" fill="var(--geom-select, #0ff)"/></marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.05513" markerHeight="0.05513" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1"><line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/></marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.05513" markerHeight="0.05513" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1"><line x1="-1.8" y1="-4.5" x2="-1.8" y2="4.5" class="geom-tick-mark"/><line x1="1.8" y1="-4.5" x2="1.8" y2="4.5" class="geom-tick-mark"/></marker>
+            <marker viewBox="-6 -6 12 12" refX="0" refY="0" markerWidth="0.05513" markerHeight="0.05513" markerUnits="userSpaceOnUse" orient="auto" data-geom-tick-marker="1"><line x1="-3.2" y1="-4.5" x2="-3.2" y2="4.5" class="geom-tick-mark"/><line x1="0" y1="-4.5" x2="0" y2="4.5" class="geom-tick-mark"/><line x1="3.2" y1="-4.5" x2="3.2" y2="4.5" class="geom-tick-mark"/></marker>
+          </defs>
+          <g data-layer="graphics">
+            <path data-id="S0" data-step-index="6" class="segment" data-category="graphics" d="M 0 0 L 0 -0.5 L 0 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="S1" data-step-index="7" class="segment" data-category="graphics" d="M 1 0 L 1 -0.5 L 1 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="S2" data-step-index="12" class="segment" data-category="graphics" d="M 1.41421 0 L 1.41421 -0.5 L 1.41421 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="S3" data-step-index="17" class="segment" data-category="graphics" d="M 1.73205 0 L 1.73205 -0.5 L 1.73205 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="S4" data-step-index="22" class="segment" data-category="graphics" d="M 2 0 L 2 -0.5 L 2 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="S5" data-step-index="27" class="segment" data-category="graphics" d="M 2.23607 0 L 2.23607 -0.5 L 2.23607 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="SP" data-step-index="34" class="segment golden" data-category="graphics" d="M 1.61803 0 L 1.61803 -0.5 L 1.61803 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="SB" data-step-index="35" class="segment" data-category="graphics" d="M 0 0 L 1.11803 0 L 2.23607 0" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+            <path data-id="ST" data-step-index="36" class="segment" data-category="graphics" d="M 0 -1 L 1.11803 -1 L 2.23607 -1" fill="none" marker-start="url(#marker-segment)" marker-end="url(#marker-segment)"/>
+          </g>
+          <g data-layer="elements">
+            <line data-id="L0" data-step-index="4" class="line guide" data-category="elements" data-line-p0="0,0" data-line-dir="1,0" x1="-2.34" y1="0" x2="4.59" y2="0"/>
+            <line data-id="L1" data-step-index="5" class="line guide" data-category="elements" data-line-p0="0,-1" data-line-dir="1,0" x1="-2.34" y1="-1" x2="4.59" y2="-1"/>
+            <circle data-id="C2" data-step-index="8" class="circle guide" data-category="elements" cx="0" cy="0" r="1.41421" fill="none"/>
+            <circle data-id="CT2" data-step-index="9" class="circle guide" data-category="elements" cx="0" cy="-1" r="1.41421" fill="none"/>
+            <circle data-id="C3" data-step-index="13" class="circle guide" data-category="elements" cx="0" cy="0" r="1.73205" fill="none"/>
+            <circle data-id="CT3" data-step-index="14" class="circle guide" data-category="elements" cx="0" cy="-1" r="1.73205" fill="none"/>
+            <circle data-id="C4" data-step-index="18" class="circle guide" data-category="elements" cx="0" cy="0" r="2" fill="none"/>
+            <circle data-id="CT4" data-step-index="19" class="circle guide" data-category="elements" cx="0" cy="-1" r="2" fill="none"/>
+            <circle data-id="C5" data-step-index="23" class="circle guide" data-category="elements" cx="0" cy="0" r="2.23607" fill="none"/>
+            <circle data-id="CT5" data-step-index="24" class="circle guide" data-category="elements" cx="0" cy="-1" r="2.23607" fill="none"/>
+            <circle data-id="CP1" data-step-index="30" class="circle golden" data-category="elements" cx="0.5" cy="0" r="1.11803" fill="none"/>
+            <circle data-id="CP2" data-step-index="31" class="circle guide" data-category="elements" cx="0.5" cy="-1" r="1.11803" fill="none"/>
+          </g>
+          <g data-layer="points">
+            <circle data-id="O" data-step-index="0" class="point given" data-category="points" cx="0" cy="0" r="0.01969" data-latex-x="0" data-latex-y="0"/>
+            <circle data-id="A" data-step-index="1" class="point given" data-category="points" cx="1" cy="0" r="0.01969" data-latex-x="1" data-latex-y="0"/>
+            <circle data-id="B" data-step-index="2" class="point given" data-category="points" cx="1" cy="-1" r="0.01969" data-latex-x="1" data-latex-y="1"/>
+            <circle data-id="C" data-step-index="3" class="point given" data-category="points" cx="0" cy="-1" r="0.01969" data-latex-x="0" data-latex-y="1"/>
+            <circle data-id="R2" data-step-index="10" class="point" data-category="points" cx="1.41421" cy="0" r="0.01969" data-latex-x="\sqrt{2}" data-latex-y="0"/>
+            <circle data-id="T2" data-step-index="11" class="point" data-category="points" cx="1.41421" cy="-1" r="0.01969" data-latex-x="\sqrt{2}" data-latex-y="1"/>
+            <circle data-id="R3" data-step-index="15" class="point" data-category="points" cx="1.73205" cy="0" r="0.01969" data-latex-x="\sqrt{3}" data-latex-y="0"/>
+            <circle data-id="T3" data-step-index="16" class="point" data-category="points" cx="1.73205" cy="-1" r="0.01969" data-latex-x="\sqrt{3}" data-latex-y="1"/>
+            <circle data-id="R4" data-step-index="20" class="point" data-category="points" cx="2" cy="0" r="0.01969" data-latex-x="2" data-latex-y="0"/>
+            <circle data-id="T4" data-step-index="21" class="point" data-category="points" cx="2" cy="-1" r="0.01969" data-latex-x="2" data-latex-y="1"/>
+            <circle data-id="R5" data-step-index="25" class="point" data-category="points" cx="2.23607" cy="0" r="0.01969" data-latex-x="\sqrt{5}" data-latex-y="0"/>
+            <circle data-id="T5" data-step-index="26" class="point" data-category="points" cx="2.23607" cy="-1" r="0.01969" data-latex-x="\sqrt{5}" data-latex-y="1"/>
+            <circle data-id="M" data-step-index="28" class="point guide" data-category="points" cx="0.5" cy="0" r="0.01969" data-latex-x="\frac{1}{2}" data-latex-y="0"/>
+            <circle data-id="N" data-step-index="29" class="point guide" data-category="points" cx="0.5" cy="-1" r="0.01969" data-latex-x="\frac{1}{2}" data-latex-y="1"/>
+            <circle data-id="P1" data-step-index="32" class="point golden" data-category="points" cx="1.61803" cy="0" r="0.01969" data-latex-x="\frac{1}{2} + \frac{\sqrt{5}}{2}" data-latex-y="0"/>
+            <circle data-id="Q1" data-step-index="33" class="point golden" data-category="points" cx="1.61803" cy="-1" r="0.01969" data-latex-x="\frac{1}{2} + \frac{\sqrt{5}}{2}" data-latex-y="1"/>
+          </g>
+          <g data-layer="labels">
+            <text data-point-id="O" data-anchor-x="0" data-anchor-y="0" x="0.04331" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label given-label">O</text>
+            <text data-point-id="A" data-anchor-x="1" data-anchor-y="0" x="1.04331" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label given-label">A</text>
+            <text data-point-id="B" data-anchor-x="1" data-anchor-y="-1" x="1.04331" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label given-label">B</text>
+            <text data-point-id="C" data-anchor-x="0" data-anchor-y="-1" x="0.04331" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label given-label">C</text>
+            <text data-point-id="R2" data-anchor-x="1.41421" data-anchor-y="0" x="1.45753" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label">R2</text>
+            <text data-point-id="T2" data-anchor-x="1.41421" data-anchor-y="-1" x="1.45753" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label">T2</text>
+            <text data-point-id="R3" data-anchor-x="1.73205" data-anchor-y="0" x="1.77536" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label">R3</text>
+            <text data-point-id="T3" data-anchor-x="1.73205" data-anchor-y="-1" x="1.77536" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label">T3</text>
+            <text data-point-id="R4" data-anchor-x="2" data-anchor-y="0" x="2.04331" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label">R4</text>
+            <text data-point-id="T4" data-anchor-x="2" data-anchor-y="-1" x="2.04331" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label">T4</text>
+            <text data-point-id="R5" data-anchor-x="2.23607" data-anchor-y="0" x="2.27938" y="-0.03938" text-anchor="start" font-size="0.063" class="point-label">R5</text>
+            <text data-point-id="T5" data-anchor-x="2.23607" data-anchor-y="-1" x="2.27938" y="-1.03937" text-anchor="start" font-size="0.063" class="point-label">T5</text>
+            <text data-point-id="M" data-anchor-x="0.5" data-anchor-y="0" x="0.54331" y="-0.03938" text-anchor="start" font-size="0.05513" class="point-label guide-label">M</text>
+            <text data-point-id="N" data-anchor-x="0.5" data-anchor-y="-1" x="0.54331" y="-1.03937" text-anchor="start" font-size="0.05513" class="point-label guide-label">N</text>
+            <text data-point-id="P1" data-anchor-x="1.61803" data-anchor-y="0" x="1.57472" y="0.07087" text-anchor="end" font-size="0.063" class="point-label">P1</text>
+            <text data-point-id="Q1" data-anchor-x="1.61803" data-anchor-y="-1" x="1.57472" y="-0.92912" text-anchor="end" font-size="0.063" class="point-label">Q1</text>
+          </g>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="dynamic-symmetry-ladder/index.html">Dynamic Symmetry Straightedge-and-Compass Ladder</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Constructs the root-rectangle progression and golden section purely via targeted compass-and-straightedge intersections from the unit square in exact SymPy algebra.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/metallic-means-palladio/index"
+                 data-card-type="article"
+                 data-title="Metallic Means &amp; Palladian Harmonic Room Proportions"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Metallic Means &amp; Palladian Harmonic Room Proportions Exact quadratic metallic means (Golden σ₁, Silver σ₂, Bronze σ₃) unified with Palladio’s Book I Ch. 21 seven harmonic room ratios and three ceiling means.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="metallic-means-palladio/index.html" aria-label="Metallic Means &amp; Palladian Harmonic Room Proportions">
+                <svg class="euclid-graphic euclid-thumbnail orders-plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Metallic Means &amp; Palladian Room Ratios" data-graphic-id="study_metallic-means-palladio" data-svg-scope="s-7c457c64">
+          <style>
+            svg[data-svg-scope="s-7c457c64"] { --p-bg: #0d1017; --p-panel: #131823; --p-fg: #eef2f7; --p-det: #8e9db2; --p-scaf: #3b495e; --p-gold: #d4af37 }
+            body.light-mode svg[data-svg-scope="s-7c457c64"], [data-theme="light"] svg[data-svg-scope="s-7c457c64"] { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-7c457c64"] body.light-mode .orders-plate { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-7c457c64"] text { font-family: Georgia, "Times New Roman", serif }
+            svg[data-svg-scope="s-7c457c64"] .mono { font-family: ui-monospace, "Fira Code", monospace }
+          </style>
+          <rect x="0" y="0" width="640" height="400" fill="var(--p-bg, #0d1017)"/>
+          <rect x="14" y="14" width="612" height="372" fill="none" stroke="var(--p-scaf, #3b495e)" stroke-width="1.0"/>
+          <rect x="20" y="20" width="600" height="292" fill="var(--p-panel, #131823)" stroke="var(--p-scaf, #3b495e)" stroke-width="0.7" opacity="0.65"/>
+          <path d="M 14 30 L 14 14 L 30 14 M 610 14 L 626 14 L 626 30 M 14 370 L 14 386 L 30 386 M 610 386 L 626 386 L 626 370" fill="none" stroke="var(--p-gold, #d4af37)" stroke-width="1.4"/>
+          <line x1="20" y1="168" x2="620" y2="168" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <line x1="320" y1="20" x2="320" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <g class="plate-motif">
+            <rect x="116.0" y="104.0" width="339.9" height="152.0" fill="none" stroke="var(--p-fg)" stroke-width="1.9"/>
+            <line x1="268.0" y1="104.0" x2="268.0" y2="256.0" stroke="var(--p-fg)" stroke-width="1.8"/>
+            <line x1="318.7" y1="104.0" x2="318.7" y2="256.0" stroke="var(--p-det)" stroke-width="1.3"/>
+            <circle cx="318.7" cy="256.0" r="5.2" fill="none" stroke="var(--p-det)" stroke-width="1.0" opacity="0.88"/><circle cx="318.7" cy="256.0" r="1.7" fill="var(--p-det)"/>
+            <line x1="331.0" y1="104.0" x2="331.0" y2="256.0" stroke="var(--p-det)" stroke-width="1.3"/>
+            <circle cx="331.0" cy="256.0" r="5.2" fill="none" stroke="var(--p-det)" stroke-width="1.0" opacity="0.88"/><circle cx="331.0" cy="256.0" r="1.7" fill="var(--p-det)"/>
+            <line x1="344.0" y1="104.0" x2="344.0" y2="256.0" stroke="var(--p-det)" stroke-width="1.3"/>
+            <circle cx="344.0" cy="256.0" r="5.2" fill="none" stroke="var(--p-det)" stroke-width="1.0" opacity="0.88"/><circle cx="344.0" cy="256.0" r="1.7" fill="var(--p-det)"/>
+            <line x1="361.9" y1="104.0" x2="361.9" y2="256.0" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <circle cx="361.9" cy="256.0" r="5.2" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="361.9" cy="256.0" r="1.7" fill="var(--p-gold)"/>
+            <line x1="420.0" y1="104.0" x2="420.0" y2="256.0" stroke="var(--p-det)" stroke-width="1.3"/>
+            <circle cx="420.0" cy="256.0" r="5.2" fill="none" stroke="var(--p-det)" stroke-width="1.0" opacity="0.88"/><circle cx="420.0" cy="256.0" r="1.7" fill="var(--p-det)"/>
+            <line x1="455.9" y1="104.0" x2="455.9" y2="256.0" stroke="var(--p-det)" stroke-width="1.3"/>
+            <circle cx="455.9" cy="256.0" r="5.2" fill="none" stroke="var(--p-det)" stroke-width="1.0" opacity="0.88"/><circle cx="455.9" cy="256.0" r="1.7" fill="var(--p-det)"/>
+            <line x1="192.0" y1="256.0" x2="268.0" y2="104.0" stroke="var(--p-gold)" stroke-width="1.5"/>
+            <path d="M 268.0 104.0 A 169.9 169.9 0 0 1 361.9 256.0" fill="none" stroke="var(--p-gold)" stroke-width="1.7"/>
+            <circle cx="192.0" cy="256.0" r="5.7" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="192.0" cy="256.0" r="1.9" fill="var(--p-gold)"/>
+            <circle cx="268.0" cy="104.0" r="5.7" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="268.0" cy="104.0" r="1.9" fill="var(--p-gold)"/>
+          </g>
+          <line x1="20" y1="312" x2="620" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.9"/>
+          <rect x="26" y="326" width="5" height="44" rx="2" fill="#b8860b"/>
+          <text x="42" y="345" fill="var(--p-fg, #eef2f7)" font-size="16" font-weight="bold">Metallic Means &amp; Palladian Room Ratios</text>
+          <text class="mono" x="42" y="366" fill="var(--p-det, #8e9db2)" font-size="11">x² − n·x − 1 = 0 · Golden φ, Silver 1+√2, Bronze (3+√13)/2</text>
+          <rect x="486" y="330" width="126" height="32" rx="4" fill="none" stroke="#b8860b" stroke-width="1.2"/>
+          <text class="mono" x="549" y="350" text-anchor="middle" fill="#b8860b" font-size="10.5" font-weight="bold">EXACT QUADRATIC</text>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="metallic-means-palladio/index.html">Metallic Means & Palladian Harmonic Room Proportions</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Exact quadratic metallic means (Golden σ₁, Silver σ₂, Bronze σ₃) unified with Palladio’s Book I Ch. 21 seven harmonic room ratios and three ceiling means.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/schlafli-polyhedra-tilings/index"
+                 data-card-type="article"
+                 data-title="Schläfli Polyhedral &amp; Tiling Classification"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Schläfli Polyhedral &amp; Tiling Classification Evaluates 1/p + 1/q and exact angular defect 2π − q(p−2)π/p symbolically across all five Platonic solids, three Euclidean tilings, and hyperbolic tessellations.">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="schlafli-polyhedra-tilings/index.html" aria-label="Schläfli Polyhedral &amp; Tiling Classification">
+                <svg class="euclid-graphic euclid-thumbnail orders-plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Schläfli Polyhedral &amp; Tiling Classification" data-graphic-id="study_schlafli-polyhedra-tilings" data-svg-scope="s-055502a8">
+          <style>
+            svg[data-svg-scope="s-055502a8"] { --p-bg: #0d1017; --p-panel: #131823; --p-fg: #eef2f7; --p-det: #8e9db2; --p-scaf: #3b495e; --p-gold: #d4af37 }
+            body.light-mode svg[data-svg-scope="s-055502a8"], [data-theme="light"] svg[data-svg-scope="s-055502a8"] { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-055502a8"] body.light-mode .orders-plate { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-055502a8"] text { font-family: Georgia, "Times New Roman", serif }
+            svg[data-svg-scope="s-055502a8"] .mono { font-family: ui-monospace, "Fira Code", monospace }
+          </style>
+          <rect x="0" y="0" width="640" height="400" fill="var(--p-bg, #0d1017)"/>
+          <rect x="14" y="14" width="612" height="372" fill="none" stroke="var(--p-scaf, #3b495e)" stroke-width="1.0"/>
+          <rect x="20" y="20" width="600" height="292" fill="var(--p-panel, #131823)" stroke="var(--p-scaf, #3b495e)" stroke-width="0.7" opacity="0.65"/>
+          <path d="M 14 30 L 14 14 L 30 14 M 610 14 L 626 14 L 626 30 M 14 370 L 14 386 L 30 386 M 610 386 L 626 386 L 626 370" fill="none" stroke="var(--p-gold, #d4af37)" stroke-width="1.4"/>
+          <line x1="20" y1="168" x2="620" y2="168" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <line x1="320" y1="20" x2="320" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <g class="plate-motif">
+            <circle cx="320.0" cy="168.0" r="102" fill="none" stroke="var(--p-scaf)" stroke-width="1.1"/>
+            <polygon points="320.0,76.0 374.1,93.6 407.5,139.6 407.5,196.4 374.1,242.4 320.0,260.0 265.9,242.4 232.5,196.4 232.5,139.6 265.9,93.6" fill="none" stroke="var(--p-det)" stroke-width="1.2"/>
+            <polygon points="320.0,94.0 390.4,145.1 363.5,227.9 276.5,227.9 249.6,145.1" fill="none" stroke="var(--p-fg)" stroke-width="1.8"/>
+            <line x1="320.0" y1="94.0" x2="363.5" y2="227.9" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <line x1="390.4" y1="145.1" x2="276.5" y2="227.9" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <line x1="363.5" y1="227.9" x2="249.6" y2="145.1" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <line x1="276.5" y1="227.9" x2="320.0" y2="94.0" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <line x1="249.6" y1="145.1" x2="390.4" y2="145.1" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <polygon points="320.0,124.0 358.1,146.0 358.1,190.0 320.0,212.0 281.9,190.0 281.9,146.0" fill="none" stroke="var(--p-fg)" stroke-width="1.5"/>
+            <line x1="320.0" y1="168.0" x2="320.0" y2="124.0" stroke="var(--p-det)" stroke-width="1.1"/>
+            <line x1="320.0" y1="168.0" x2="358.1" y2="190.0" stroke="var(--p-det)" stroke-width="1.1"/>
+            <line x1="320.0" y1="168.0" x2="281.9" y2="190.0" stroke="var(--p-det)" stroke-width="1.1"/>
+            <circle cx="320.0" cy="168.0" r="6.4" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="320.0" cy="168.0" r="2.3" fill="var(--p-gold)"/>
+          </g>
+          <line x1="20" y1="312" x2="620" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.9"/>
+          <rect x="26" y="326" width="5" height="44" rx="2" fill="#2b5b84"/>
+          <text x="42" y="345" fill="var(--p-fg, #eef2f7)" font-size="16" font-weight="bold">Schläfli Polyhedral &amp; Tiling Classification</text>
+          <text class="mono" x="42" y="366" fill="var(--p-det, #8e9db2)" font-size="11">1/p + 1/q &gt; 1/2 (Platonic) · = 1/2 (Euclidean) · &lt; 1/2…</text>
+          <rect x="486" y="330" width="126" height="32" rx="4" fill="none" stroke="#2b5b84" stroke-width="1.2"/>
+          <text class="mono" x="549" y="350" text-anchor="middle" fill="#2b5b84" font-size="10.5" font-weight="bold">{p, q} DEFECT</text>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="schlafli-polyhedra-tilings/index.html">Schläfli Polyhedral & Tiling Classification</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Evaluates 1/p + 1/q and exact angular defect 2π − q(p−2)π/p symbolically across all five Platonic solids, three Euclidean tilings, and hyperbolic tessellations.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+        <article class="card excerpt"
+                 data-card-id="studies/klein-erlanger-programm/index"
+                 data-card-type="article"
+                 data-title="Klein’s Erlanger Programm Invariant Hierarchy (1872)"
+                 data-death-year=""
+                 data-year=""
+                 data-published-at=""
+                 data-kinds=""
+                 data-topics=""
+                 data-languages=""
+                 data-era=""
+                 data-search="Klein’s Erlanger Programm Invariant Hierarchy (1872) Orders Euclidean, Similarity, Affine, Projective, and Topological geometries by nested transformation groups and their exact rational invariants (quadrance, spread, cross-ratio, Euler characteristic).">
+          <div class="content card-inner">
+            <figure class="card-media excerpt-svg">
+              <a href="klein-erlanger-programm/index.html" aria-label="Klein’s Erlanger Programm Invariant Hierarchy (1872)">
+                <svg class="euclid-graphic euclid-thumbnail orders-plate" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" role="img" aria-label="Klein&#x27;s Erlanger Programm (1872)" data-graphic-id="study_klein-erlanger-programm" data-svg-scope="s-ddffa6e7">
+          <style>
+            svg[data-svg-scope="s-ddffa6e7"] { --p-bg: #0d1017; --p-panel: #131823; --p-fg: #eef2f7; --p-det: #8e9db2; --p-scaf: #3b495e; --p-gold: #d4af37 }
+            body.light-mode svg[data-svg-scope="s-ddffa6e7"], [data-theme="light"] svg[data-svg-scope="s-ddffa6e7"] { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-ddffa6e7"] body.light-mode .orders-plate { --p-bg: #f8f5ee; --p-panel: #efeae0; --p-fg: #181c24; --p-det: #556173; --p-scaf: #b3bcc9; --p-gold: #a8760b }
+            svg[data-svg-scope="s-ddffa6e7"] text { font-family: Georgia, "Times New Roman", serif }
+            svg[data-svg-scope="s-ddffa6e7"] .mono { font-family: ui-monospace, "Fira Code", monospace }
+          </style>
+          <rect x="0" y="0" width="640" height="400" fill="var(--p-bg, #0d1017)"/>
+          <rect x="14" y="14" width="612" height="372" fill="none" stroke="var(--p-scaf, #3b495e)" stroke-width="1.0"/>
+          <rect x="20" y="20" width="600" height="292" fill="var(--p-panel, #131823)" stroke="var(--p-scaf, #3b495e)" stroke-width="0.7" opacity="0.65"/>
+          <path d="M 14 30 L 14 14 L 30 14 M 610 14 L 626 14 L 626 30 M 14 370 L 14 386 L 30 386 M 610 386 L 626 386 L 626 370" fill="none" stroke="var(--p-gold, #d4af37)" stroke-width="1.4"/>
+          <line x1="20" y1="168" x2="620" y2="168" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <line x1="320" y1="20" x2="320" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.5" opacity="0.4"/>
+          <g class="plate-motif">
+            <line x1="140" y1="114" x2="258" y2="92" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="114" x2="258" y2="168" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="114" x2="258" y2="244" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="168" x2="258" y2="92" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="168" x2="258" y2="168" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="168" x2="258" y2="244" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="222" x2="258" y2="92" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="222" x2="258" y2="168" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="140" y1="222" x2="258" y2="244" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="92" x2="382" y2="124" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="92" x2="382" y2="212" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="168" x2="382" y2="124" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="168" x2="382" y2="212" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="244" x2="382" y2="124" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="258" y1="244" x2="382" y2="212" stroke="var(--p-det)" stroke-width="1.3"/>
+            <line x1="382" y1="124" x2="498" y2="168" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <line x1="382" y1="212" x2="498" y2="168" stroke="var(--p-gold)" stroke-width="1.3"/>
+            <circle cx="140.0" cy="114.0" r="5.8" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="140.0" cy="114.0" r="2.0" fill="var(--p-gold)"/>
+            <circle cx="140.0" cy="168.0" r="5.8" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="140.0" cy="168.0" r="2.0" fill="var(--p-gold)"/>
+            <circle cx="140.0" cy="222.0" r="5.8" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="140.0" cy="222.0" r="2.0" fill="var(--p-gold)"/>
+            <circle cx="258.0" cy="92.0" r="5.8" fill="none" stroke="var(--p-fg)" stroke-width="1.0" opacity="0.88"/><circle cx="258.0" cy="92.0" r="2.0" fill="var(--p-fg)"/>
+            <circle cx="258.0" cy="168.0" r="5.8" fill="none" stroke="var(--p-fg)" stroke-width="1.0" opacity="0.88"/><circle cx="258.0" cy="168.0" r="2.0" fill="var(--p-fg)"/>
+            <circle cx="258.0" cy="244.0" r="5.8" fill="none" stroke="var(--p-fg)" stroke-width="1.0" opacity="0.88"/><circle cx="258.0" cy="244.0" r="2.0" fill="var(--p-fg)"/>
+            <circle cx="382.0" cy="124.0" r="5.8" fill="none" stroke="var(--p-fg)" stroke-width="1.0" opacity="0.88"/><circle cx="382.0" cy="124.0" r="2.0" fill="var(--p-fg)"/>
+            <circle cx="382.0" cy="212.0" r="5.8" fill="none" stroke="var(--p-fg)" stroke-width="1.0" opacity="0.88"/><circle cx="382.0" cy="212.0" r="2.0" fill="var(--p-fg)"/>
+            <circle cx="498.0" cy="168.0" r="6.8" fill="none" stroke="var(--p-gold)" stroke-width="1.0" opacity="0.88"/><circle cx="498.0" cy="168.0" r="2.5" fill="var(--p-gold)"/>
+          </g>
+          <line x1="20" y1="312" x2="620" y2="312" stroke="var(--p-scaf, #3b495e)" stroke-width="0.9"/>
+          <rect x="26" y="326" width="5" height="44" rx="2" fill="#5a4fcf"/>
+          <text x="42" y="345" fill="var(--p-fg, #eef2f7)" font-size="16" font-weight="bold">Klein&#x27;s Erlanger Programm (1872)</text>
+          <text class="mono" x="42" y="366" fill="var(--p-det, #8e9db2)" font-size="11">E(n) ⊂ Sim(n) ⊂ Aff(n) ⊂ PGL(n+1) ⊂ Homeo(X)</text>
+          <rect x="486" y="330" width="126" height="32" rx="4" fill="none" stroke="#5a4fcf" stroke-width="1.2"/>
+          <text class="mono" x="549" y="350" text-anchor="middle" fill="#5a4fcf" font-size="10.5" font-weight="bold">5 GROUP RANKS</text>
+        </svg>
+              </a>
+            </figure>
+            <section class="card-main">
+              <header class="card-header">
+                <div class="card-header-text">
+                  <h2 class="card-title"><a href="klein-erlanger-programm/index.html">Klein’s Erlanger Programm Invariant Hierarchy (1872)</a></h2>
+                </div>
+              </header>
+              <div class="card-body collection-directory-excerpt">
+                <p>Orders Euclidean, Similarity, Affine, Projective, and Topological geometries by nested transformation groups and their exact rational invariants (quadrance, spread, cross-ratio, Euler characteristic).</p>
+              </div>
+            </section>
+          </div>
+        </article>
+            </section></section>
 
       </div>
       <footer class="book-footer">
         <div class="book-footer-ornament">&#10086;</div>
         <div class="book-footer-nav">
           <div class="book-nav-prev">
-            <a class="book-nav-btn" href="../canon/constructive-hierarchies.html" title="Constructive Hierarchies">&larr; <span class="nav-label">Prev</span></a>
+            <a class="book-nav-btn" href="../canon/constructive-hierarchies/geometor-levels-field-towers.html" title="GEOMETOR Levels &amp; Trees — Generation-Depth Constructive Field Towers">&larr; <span class="nav-label">Prev</span></a>
           </div>
           <div class="book-nav-center">
             <a class="book-toc-link" href="../index.html">Geometric Orders</a>
           </div>
           <div class="book-nav-next">
-            <a class="book-nav-btn" href="../usage/index.html" title="Usage"><span class="nav-label">Next</span> &rarr;</a>
+            <a class="book-nav-btn" href="dynamic-symmetry-ladder/index.html" title="Dynamic Symmetry Straightedge-and-Compass Ladder"><span class="nav-label">Next</span> &rarr;</a>
           </div>
         </div>
       </footer>
@@ -245,7 +482,6 @@
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
-        <li><a href="../types/canon.html">canon</a></li>
         <li><a href="../types/log.html">log</a></li>
       </ul>
     </aside>

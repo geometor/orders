@@ -1,16 +1,20 @@
 :navigation: header
 :order: 20
 :nav_title: Canon
+:breadcrumb_title: Canon
+:kicker: 4 Pillars · 18 Canonical Works
+:excerpt: 18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:description: 18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models.
+:featured_image: /_static/images/plates/pillar_deductive-orders.svg
+:card_image: /_static/images/plates/pillar_deductive-orders.svg
 
-=========================
-Mathematical Orders Canon
-=========================
+Geometric Orders Canon
+======================
 
-.. rubric:: 16 Classic Mathematical Canons Across Four Structural Pillars
+.. rubric:: 18 Foundational Works Organized into 4 Hierarchical Pillars
 
-Sixteen foundational mathematical works tracing deductive dependency graphs, proportional ratios, polyhedral symmetry lattices, and constructive field hierarchies across the GEOMETOR archive.
+18 foundational works organized hierarchically across 4 structural pillars, linking archival witnesses, drawing plates, and executable models. Select any pillar below to browse its curated collection of individual works:
 
 .. collection::
-   :type: canon
    :sort: order
    :layout: cards
