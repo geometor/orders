@@ -14,18 +14,24 @@ Geometric Orders
 
 .. include:: intro.rst
 
-.. figure:: _static/images/dynamic_symmetry_orders.svg
-   :alt: Exact Symbolic Dynamic Symmetry Root-Rectangle and Golden Section Ladder
-   :align: center
+Collections & Exact Symbolic Studies
+------------------------------------
 
-   Pure straightedge-and-compass construction of the **Dynamic Symmetry Root-Rectangle & Golden-Section Order Ladder** (``1 → √2 → √3 → 2 → √5 → φ``) computed in exact SymPy algebra via :func:`geometor.orders.build_dynamic_symmetry_model` and rendered by ``geometor.explorer``.
+.. card:: canon/index
+   :layout: hero
+   :highlights: Deductive & Axiomatic Orders <canon/deductive-orders/index>, Proportional, Musical & Metallic… <canon/proportional-orders/index>, Polyhedral, Tiling &… <canon/symmetry-polyhedral-orders/index>, Constructive Complexity &… <canon/constructive-hierarchies/index>
 
-Core Pillars & Cross-Org Links
-------------------------------
+.. card:: studies/index
+   :layout: hero
+   :highlights: Dynamic Symmetry <studies/dynamic-symmetry-ladder/index>, Metallic Means <studies/metallic-means-palladio/index>, Schläfli Classification <studies/schlafli-polyhedra-tilings/index>, Erlanger Programm <studies/klein-erlanger-programm/index>
 
-- **Mathematical Orders Canon** (:doc:`canon/index`) — 16 classic works across *Deductive Orders*, *Proportional & Metallic Orders*, *Polyhedral & Symmetry Orders*, and *Constructive Field Towers*, linked directly into sister GEOMETOR codices.
-- **Exact Symbolic Order Studies** (:doc:`studies/index`) — Live exact proofs for Metallic Means, Palladian Room Proportions, Schläfli Regular Polyhedra & Tilings, Klein's *Erlanger Programm* Invariant Lattice, and Dynamic Symmetry.
-- **Cross-Org Orders Network** — Anchors the exact mathematical roots of `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ (Classical Architectural Orders) and `photon-platform/orders <https://photon-platform.github.io/orders>`_ (Library & Knowledge Classification Orders).
+Five-Org Orders Constellation
+-----------------------------
+
+- `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ — Classical architectural canons (`vitruvius <https://phiarchitect.github.io/vitruvius/>`_, `vignola <https://phiarchitect.github.io/vignola/>`_, `palladio <https://phiarchitect.github.io/palladio/>`_)
+- `photon-platform/orders <https://photon-platform.github.io/orders>`_ — Library classification, natural taxonomies, and periodic tables
+- `harmonic-resonance/orders <https://harmonic-resonance.github.io/orders>`_ — Exact rational tuning lattices, modes, and Euclidean rhythms
+- `phi-WORKS/orders <https://phi-works.github.io/orders>`_ — Craft joinery, ISO tolerances, kinematics, and habitat permanence
 
 .. toctree::
    :hidden:
