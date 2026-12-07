@@ -12,11 +12,14 @@ from geometor.orders import (
     PALLADIAN_ROOM_RATIOS,
     build_dynamic_symmetry_model,
     classify_schlafli,
+    janet_shell_capacity_exact,
     load_shelf,
     metallic_mean,
     plan_harvest,
     quadrance_exact,
     render_dynamic_symmetry_svg,
+    telluric_helix_exact,
+    tetrahedral_shell_sum_exact,
 )
 from geometor.orders.app import run
 
@@ -98,3 +101,15 @@ def test_svg_erlanger_and_cli() -> None:
     assert run(["metallic", "--json"]) == 0
     assert run(["schlafli", "5", "3", "--json"]) == 0
     assert run(["erlanger", "--json"]) == 0
+
+
+def test_periodic_quantum_symmetry_and_telluric_helix_exact() -> None:
+    """Verify exact symbolic 2*k**2 Janet shell capacities and Chancourtois Telluric Helix."""
+    caps = [janet_shell_capacity_exact(p) for p in range(1, 9)]
+    assert caps == [sp.Integer(v) for v in (2, 2, 8, 8, 18, 18, 32, 32)]
+    assert tetrahedral_shell_sum_exact(8) == sp.Integer(120)
+    x, y, z = telluric_helix_exact(16)
+    assert x == sp.Integer(1) and y == sp.Integer(0) and z == sp.Integer(1)
+    x4, y4, z4 = telluric_helix_exact(4)
+    assert x4 == sp.Integer(0) and y4 == sp.Integer(1) and z4 == sp.Rational(1, 4)
+

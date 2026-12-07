@@ -19,7 +19,6 @@ Geometric Orders
 Core Pillars & Cross-Org Links
 ------------------------------
 
-- **Gathering & Symbolic Capture Process** (:doc:`process/index`) — Our shared cross-org 6-stage Orders Protocol pairing Digital Scriptorium plate capture with exact SymPy algebraic verification.
 - **Mathematical Orders Canon** (:doc:`canon/index`) — 16 classic works across *Deductive Orders*, *Proportional & Metallic Orders*, *Polyhedral & Symmetry Orders*, and *Constructive Field Towers*, linked directly into sister GEOMETOR codices.
 - **Exact Symbolic Order Studies** (:doc:`studies/index`) — Live exact proofs for Metallic Means, Palladian Room Proportions, Schläfli Regular Polyhedra & Tilings, Klein's *Erlanger Programm* Invariant Lattice, and Dynamic Symmetry.
 - **Cross-Org Orders Network** — Anchors the exact mathematical roots of `phiarchitect/orders <https://phiarchitect.github.io/orders>`_ (Classical Architectural Orders) and `photon-platform/orders <https://photon-platform.github.io/orders>`_ (Library & Knowledge Classification Orders).
@@ -29,7 +28,6 @@ Core Pillars & Cross-Org Links
    :maxdepth: 2
 
    about/index
-   process/index
    canon/index
    studies/index
    usage/index

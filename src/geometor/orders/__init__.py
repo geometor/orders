@@ -21,12 +21,15 @@ from .parametric import (
     SchlafliClassification,
     build_dynamic_symmetry_model,
     classify_schlafli,
+    janet_shell_capacity_exact,
     metallic_mean,
     quadrance_exact,
     render_dynamic_symmetry_svg,
+    telluric_helix_exact,
+    tetrahedral_shell_sum_exact,
 )
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = [
     "DEFAULT_SHELF_PATH",
@@ -46,10 +49,13 @@ __all__ = [
     "build_dynamic_symmetry_model",
     "classify_schlafli",
     "harvest_work",
+    "janet_shell_capacity_exact",
     "load_provenance",
     "load_shelf",
     "metallic_mean",
     "plan_harvest",
     "quadrance_exact",
     "render_dynamic_symmetry_svg",
+    "telluric_helix_exact",
+    "tetrahedral_shell_sum_exact",
 ]

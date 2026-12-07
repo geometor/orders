@@ -452,6 +452,58 @@
       "parametric_target": "Exact algebraic field-tower tracker on geometor.model constructions.",
       "cross_org_refs": ["geometor/levels", "geometor/trees", "geometor/model"],
       "notes": "Orders straightedge-and-compass geometry natively by constructive depth and number field."
+    },
+    {
+      "slug": "periodic-quantum-symmetry-2k2",
+      "title": "Periodic Quantum Shell Symmetry (2k²) & Telluric Helix",
+      "native_title": "Vis Tellurique (1862) / Charles Janet Left-Step Table (1928)",
+      "author": "A.-É. Béguyer de Chancourtois & Charles Janet",
+      "year": "1862 / 1928",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_group",
+      "rights_status": "public_domain",
+      "stage": "stage_5_parametric_modeled",
+      "languages": ["French", "English"],
+      "archive_urls": [
+        "https://photon-platform.github.io/orders/mendeleev_1869/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "janet-2k2-tetrahedral-packing",
+          "title": "Exact 2k² Dyad Period Packing & 45-Degree Cylindrical Telluric Helix",
+          "capture_mode": "euclid_svg",
+          "notes": "Bridges photon-platform/orders/mendeleev_1869 to exact symbolic SymPy shell geometry."
+        }
+      ],
+      "parametric_target": "Symbolic janet_shell_capacity_exact, tetrahedral_shell_sum_exact, and telluric_helix_exact.",
+      "cross_org_refs": ["photon-platform/orders", "harmonic-resonance/orders"],
+      "notes": "Unifies Mendeleev's empirical periodic table with exact tetrahedral-number quantum geometry."
+    },
+    {
+      "slug": "haeckel-radiolarian-symmetry",
+      "title": "Art Forms in Nature — Polyhedral Radiolaria & Natural Symmetry",
+      "native_title": "Kunstformen der Natur (1899–1904) / Linnaeus Systema Naturae (1735)",
+      "author": "Ernst Haeckel & Carl Linnaeus",
+      "year": "1735 / 1904",
+      "pillar": "symmetry-polyhedral-orders",
+      "order_kind": "symmetry_group",
+      "rights_status": "public_domain",
+      "stage": "stage_4_codex_live",
+      "languages": ["German", "Latin"],
+      "archive_urls": [
+        "https://photon-platform.github.io/orders/linnaeus_1735/"
+      ],
+      "drawing_plates": [
+        {
+          "plate_id": "linnaeus-crystal-haeckel-radiolaria",
+          "title": "Linnaean Regular Crystal Polyhedra (1735) & Haeckel Icosahedral Radiolaria",
+          "capture_mode": "archival_plate",
+          "notes": "Bridges photon-platform/orders/linnaeus_1735 to GEOMETOR Platonic/crystallographic geometry."
+        }
+      ],
+      "parametric_target": "Polyhedral symmetry classification linking Regnum Lapideum crystals to Schläfli symbols.",
+      "cross_org_refs": ["photon-platform/orders", "geometor/thompson", "phi-WORKS/propagate"],
+      "notes": "Connects biological and mineral classification directly to exact spherical symmetry groups."
     }
   ]
 }

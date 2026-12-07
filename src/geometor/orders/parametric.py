@@ -20,9 +20,12 @@ __all__ = [
     "SchlafliClassification",
     "build_dynamic_symmetry_model",
     "classify_schlafli",
+    "janet_shell_capacity_exact",
     "metallic_mean",
     "quadrance_exact",
     "render_dynamic_symmetry_svg",
+    "telluric_helix_exact",
+    "tetrahedral_shell_sum_exact",
 ]
 
 
@@ -376,3 +379,63 @@ def render_dynamic_symmetry_svg() -> str:
         graphic_id="dynamic-symmetry-orders",
         include_style=True,
     )
+
+
+def janet_shell_capacity_exact(period: int) -> sp.Integer:
+    """Compute Charles Janet's exact ``2*k**2`` Left-Step period capacity symbolically.
+
+    Periods pair symmetrically as ``(2, 2, 8, 8, 18, 18, 32, 32, ...)`` where
+    ``k = floor((period + 1) / 2)``.
+
+    Args:
+        period: Positive integer Janet period index (``period >= 1``).
+
+    Returns:
+        Exact :class:`sympy.Integer` capacity ``2 * k**2``.
+
+    Raises:
+        ValueError: If ``period < 1``.
+    """
+    if period < 1:
+        raise ValueError(f"Janet period must be >= 1, got {period}")
+    k = sp.Integer((period + 1) // 2)
+    return sp.Integer(2) * (k**2)
+
+
+def tetrahedral_shell_sum_exact(max_period: int) -> sp.Integer:
+    """Return the exact cumulative element count across the first ``max_period`` Janet periods.
+
+    Matches doubled tetrahedral-number packing (``2, 4, 12, 20, 38, 56, 88, 120``).
+
+    Args:
+        max_period: Positive number of Janet periods (``max_period >= 1``).
+
+    Returns:
+        Exact :class:`sympy.Integer` cumulative capacity.
+    """
+    if max_period < 1:
+        raise ValueError(f"max_period must be >= 1, got {max_period}")
+    return sp.Integer(sum(janet_shell_capacity_exact(p) for p in range(1, max_period + 1)))
+
+
+def telluric_helix_exact(
+    atomic_weight: sp.Rational | int,
+    circumference: int = 16,
+) -> tuple[sp.Expr, sp.Expr, sp.Rational]:
+    """Compute exact symbolic 3D coordinates on Chancourtois's 1862 *Vis Tellurique* helix.
+
+    A 45-degree cylindrical helix of period ``circumference = 16`` (oxygen atomic weight)
+    places homologous chemical elements along vertical generators of the unit cylinder.
+
+    Args:
+        atomic_weight: Exact rational or integer atomic weight (e.g. ``16`` for Oxygen).
+        circumference: Helical period base (default ``16``).
+
+    Returns:
+        Exact symbolic tuple ``(cos(theta), sin(theta), atomic_weight / circumference)``.
+    """
+    w = sp.Rational(atomic_weight)
+    c = sp.Integer(circumference)
+    theta = sp.Integer(2) * sp.pi * w / c
+    return (sp.simplify(sp.cos(theta)), sp.simplify(sp.sin(theta)), sp.Rational(w, c))
+
