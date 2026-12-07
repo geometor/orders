@@ -23,17 +23,69 @@
       "emblem": "https://geometor.github.io/orders/_static/logo.png",
       "image_alt": "About"
     },
+    "canon/constructive-hierarchies": {
+      "id": "canon/constructive-hierarchies",
+      "docname": "canon/constructive-hierarchies",
+      "type": "canon",
+      "title": "Constructive Hierarchies",
+      "url": "https://geometor.github.io/orders/canon/constructive-hierarchies.html",
+      "kicker": "GEOMETOR • orders",
+      "hero_kicker": "Pillar IV · Constructive Hierarchies",
+      "description": "Émile Lemoine’s Géométrographie complexity measure, D’Arcy Thompson’s coordinate-grid transformations, and GEOMETOR generation-depth field towers.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "image_alt": "Constructive Hierarchies"
+    },
+    "canon/deductive-orders": {
+      "id": "canon/deductive-orders",
+      "docname": "canon/deductive-orders",
+      "type": "canon",
+      "title": "Deductive Orders",
+      "url": "https://geometor.github.io/orders/canon/deductive-orders.html",
+      "kicker": "GEOMETOR • orders",
+      "hero_kicker": "Pillar I · Deductive Orders",
+      "description": "Euclid’s Elements, Pappus’s Mathematical Collection, Pasch, and Hilbert’s Grundlagen — prerequisite DAGs, problem genera, and the axioms of order (Anordnung).",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "image_alt": "Deductive Orders"
+    },
     "canon/index": {
       "id": "canon/index",
       "docname": "canon/index",
       "type": "article",
-      "title": "Mathematical Orders Seed Canon",
+      "title": "Mathematical Orders Canon",
       "url": "https://geometor.github.io/orders/canon/",
       "kicker": "GEOMETOR • orders",
-      "description": "The authoritative manifest lives in resources/shelf.json and is queryable via geometor-orders shelf --json.",
+      "description": "Sixteen foundational mathematical works tracing deductive dependency graphs, proportional ratios, polyhedral symmetry lattices, and constructive field hierarchies across the GEOMETOR archive.",
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/orders/_static/logo.png",
-      "image_alt": "Mathematical Orders Seed Canon"
+      "image_alt": "Mathematical Orders Canon"
+    },
+    "canon/proportional-orders": {
+      "id": "canon/proportional-orders",
+      "docname": "canon/proportional-orders",
+      "type": "canon",
+      "title": "Proportional Orders",
+      "url": "https://geometor.github.io/orders/canon/proportional-orders.html",
+      "kicker": "GEOMETOR • orders",
+      "hero_kicker": "Pillar II · Proportional Orders",
+      "description": "Nicomachus, Pacioli’s De Divina Proportione, Dürer, Jay Hambidge’s Dynamic Symmetry, and the Palladian & Metallic Means canon.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "image_alt": "Proportional Orders"
+    },
+    "canon/symmetry-polyhedral-orders": {
+      "id": "canon/symmetry-polyhedral-orders",
+      "docname": "canon/symmetry-polyhedral-orders",
+      "type": "canon",
+      "title": "Symmetry & Polyhedral Orders",
+      "url": "https://geometor.github.io/orders/canon/symmetry-polyhedral-orders.html",
+      "kicker": "GEOMETOR • orders",
+      "hero_kicker": "Pillar III · Symmetry & Polyhedra",
+      "description": "Plato’s Timaeus, Kepler’s Harmonices Mundi, Felix Klein’s Erlanger Programm, Coxeter’s Regular Polytopes, and Fedorov/Pólya’s 17 wallpaper groups.",
+      "description_source": "meta",
+      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "image_alt": "Symmetry & Polyhedral Orders"
     },
     "changelog": {
       "id": "changelog",
@@ -225,18 +277,6 @@
       "description_source": "fallback",
       "emblem": "https://geometor.github.io/orders/_static/logo.png",
       "image_alt": "Modules"
-    },
-    "process/index": {
-      "id": "process/index",
-      "docname": "process/index",
-      "type": "article",
-      "title": "Gathering, Drawing Capture & Symbolic Proof Cycle",
-      "url": "https://geometor.github.io/orders/process/",
-      "kicker": "GEOMETOR • orders",
-      "description": "geometor/orders pairs the shared 6-stage Orders Protocol v1.0 (identical across phiarchitect/orders and photon-platform/orders) with the non-negotiable GEOMETOR Exact Symbolic Mandate:",
-      "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
-      "image_alt": "Gathering, Drawing Capture & Symbolic Proof Cycle"
     },
     "studies/index": {
       "id": "studies/index",

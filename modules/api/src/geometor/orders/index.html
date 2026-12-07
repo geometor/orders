@@ -58,9 +58,6 @@
           <a href="../../../../../about/index.html"  >About</a>
         </li>
         <li>
-          <a href="../../../../../process/index.html"  >Process</a>
-        </li>
-        <li>
           <a href="../../../../../canon/index.html"  >Canon</a>
         </li>
         <li>
@@ -187,14 +184,23 @@
         <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.orders.classify_schlafli" title="src.geometor.orders.classify_schlafli"><code class="xref py py-obj docutils literal notranslate"><span class="pre">classify_schlafli</span></code></a>(p, q) → SchlafliClassification</p></td>
         <td><p>Classify regular Schläfli symbol <code class="docutils literal notranslate"><span class="pre">{p,</span> <span class="pre">q}</span></code> via exact symbolic angular defect.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.orders.metallic_mean" title="src.geometor.orders.metallic_mean"><code class="xref py py-obj docutils literal notranslate"><span class="pre">metallic_mean</span></code></a>(n) → MetallicOrder</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.orders.janet_shell_capacity_exact" title="src.geometor.orders.janet_shell_capacity_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">janet_shell_capacity_exact</span></code></a>(period) → sympy.Integer</p></td>
+        <td><p>Compute Charles Janet's exact <code class="docutils literal notranslate"><span class="pre">2*k**2</span></code> Left-Step period capacity symbolically.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.orders.metallic_mean" title="src.geometor.orders.metallic_mean"><code class="xref py py-obj docutils literal notranslate"><span class="pre">metallic_mean</span></code></a>(n) → MetallicOrder</p></td>
         <td><p>Compute the exact symbolic <code class="docutils literal notranslate"><span class="pre">n</span></code>-th metallic mean <code class="docutils literal notranslate"><span class="pre">(n</span> <span class="pre">+</span> <span class="pre">sqrt(n**2</span> <span class="pre">+</span> <span class="pre">4))</span> <span class="pre">/</span> <span class="pre">2</span></code>.</p></td>
         </tr>
-        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.orders.quadrance_exact" title="src.geometor.orders.quadrance_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">quadrance_exact</span></code></a>(pt_a, pt_b) → sympy.Expr</p></td>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.orders.quadrance_exact" title="src.geometor.orders.quadrance_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">quadrance_exact</span></code></a>(pt_a, pt_b) → sympy.Expr</p></td>
         <td><p>Compute exact Rational Trigonometry quadrance <code class="docutils literal notranslate"><span class="pre">Q(A,</span> <span class="pre">B)</span> <span class="pre">=</span> <span class="pre">dx**2</span> <span class="pre">+</span> <span class="pre">dy**2</span></code>.</p></td>
         </tr>
-        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.orders.render_dynamic_symmetry_svg" title="src.geometor.orders.render_dynamic_symmetry_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_dynamic_symmetry_svg</span></code></a>() → str</p></td>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.orders.render_dynamic_symmetry_svg" title="src.geometor.orders.render_dynamic_symmetry_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_dynamic_symmetry_svg</span></code></a>() → str</p></td>
         <td><p>Render the exact <code class="docutils literal notranslate"><span class="pre">geometor.model</span></code> Dynamic Symmetry ladder via <code class="docutils literal notranslate"><span class="pre">geometor.explorer</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.geometor.orders.telluric_helix_exact" title="src.geometor.orders.telluric_helix_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">telluric_helix_exact</span></code></a>(atomic_weight[, circumference]) → tuple[sympy.Expr, sympy.Expr, sympy.Rational]</p></td>
+        <td><p>Compute exact symbolic 3D coordinates on Chancourtois's 1862 <em>Vis Tellurique</em> helix.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.geometor.orders.tetrahedral_shell_sum_exact" title="src.geometor.orders.tetrahedral_shell_sum_exact"><code class="xref py py-obj docutils literal notranslate"><span class="pre">tetrahedral_shell_sum_exact</span></code></a>(max_period) → sympy.Integer</p></td>
+        <td><p>Return the exact cumulative element count across the first <code class="docutils literal notranslate"><span class="pre">max_period</span></code> Janet periods.</p></td>
         </tr>
         </tbody>
         </table>
@@ -812,6 +818,25 @@
         </dd></dl>
 
         <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.orders.janet_shell_capacity_exact">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">janet_shell_capacity_exact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">period</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">sympy.Integer</span></span></span><a class="headerlink" href="#src.geometor.orders.janet_shell_capacity_exact" title="Link to this definition">¶</a></dt>
+        <dd><p>Compute Charles Janet’s exact <code class="docutils literal notranslate"><span class="pre">2*k**2</span></code> Left-Step period capacity symbolically.</p>
+        <p>Periods pair symmetrically as <code class="docutils literal notranslate"><span class="pre">(2,</span> <span class="pre">2,</span> <span class="pre">8,</span> <span class="pre">8,</span> <span class="pre">18,</span> <span class="pre">18,</span> <span class="pre">32,</span> <span class="pre">32,</span> <span class="pre">...)</span></code> where
+        <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">floor((period</span> <span class="pre">+</span> <span class="pre">1)</span> <span class="pre">/</span> <span class="pre">2)</span></code>.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>period</strong> – Positive integer Janet period index (<code class="docutils literal notranslate"><span class="pre">period</span> <span class="pre">&gt;=</span> <span class="pre">1</span></code>).</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Integer</span></code> capacity <code class="docutils literal notranslate"><span class="pre">2</span> <span class="pre">*</span> <span class="pre">k**2</span></code>.</p>
+        </dd>
+        <dt class="field-odd">Raises<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>ValueError</strong> – If <code class="docutils literal notranslate"><span class="pre">period</span> <span class="pre">&lt;</span> <span class="pre">1</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
         <dt class="sig sig-object py" id="src.geometor.orders.metallic_mean">
         <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">metallic_mean</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.geometor.orders.MetallicOrder" title="src.geometor.orders.MetallicOrder"><span class="pre">MetallicOrder</span></a></span></span><a class="headerlink" href="#src.geometor.orders.metallic_mean" title="Link to this definition">¶</a></dt>
         <dd><p>Compute the exact symbolic <code class="docutils literal notranslate"><span class="pre">n</span></code>-th metallic mean <code class="docutils literal notranslate"><span class="pre">(n</span> <span class="pre">+</span> <span class="pre">sqrt(n**2</span> <span class="pre">+</span> <span class="pre">4))</span> <span class="pre">/</span> <span class="pre">2</span></code>.</p>
@@ -856,9 +881,43 @@
         </dl>
         </dd></dl>
 
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.orders.telluric_helix_exact">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">telluric_helix_exact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">atomic_weight</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">sympy.Rational</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">int</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">circumference</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">16</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Expr</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">sympy.Rational</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.geometor.orders.telluric_helix_exact" title="Link to this definition">¶</a></dt>
+        <dd><p>Compute exact symbolic 3D coordinates on Chancourtois’s 1862 <em>Vis Tellurique</em> helix.</p>
+        <p>A 45-degree cylindrical helix of period <code class="docutils literal notranslate"><span class="pre">circumference</span> <span class="pre">=</span> <span class="pre">16</span></code> (oxygen atomic weight)
+        places homologous chemical elements along vertical generators of the unit cylinder.</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>atomic_weight</strong> – Exact rational or integer atomic weight (e.g. <code class="docutils literal notranslate"><span class="pre">16</span></code> for Oxygen).</p></li>
+        <li><p><strong>circumference</strong> – Helical period base (default <code class="docutils literal notranslate"><span class="pre">16</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact symbolic tuple <code class="docutils literal notranslate"><span class="pre">(cos(theta),</span> <span class="pre">sin(theta),</span> <span class="pre">atomic_weight</span> <span class="pre">/</span> <span class="pre">circumference)</span></code>.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.geometor.orders.tetrahedral_shell_sum_exact">
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">tetrahedral_shell_sum_exact</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">max_period</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">int</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">sympy.Integer</span></span></span><a class="headerlink" href="#src.geometor.orders.tetrahedral_shell_sum_exact" title="Link to this definition">¶</a></dt>
+        <dd><p>Return the exact cumulative element count across the first <code class="docutils literal notranslate"><span class="pre">max_period</span></code> Janet periods.</p>
+        <p>Matches doubled tetrahedral-number packing (<code class="docutils literal notranslate"><span class="pre">2,</span> <span class="pre">4,</span> <span class="pre">12,</span> <span class="pre">20,</span> <span class="pre">38,</span> <span class="pre">56,</span> <span class="pre">88,</span> <span class="pre">120</span></code>).</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><p><strong>max_period</strong> – Positive number of Janet periods (<code class="docutils literal notranslate"><span class="pre">max_period</span> <span class="pre">&gt;=</span> <span class="pre">1</span></code>).</p>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Exact <code class="xref py py-class docutils literal notranslate"><span class="pre">sympy.Integer</span></code> cumulative capacity.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
         <dl class="py data">
         <dt class="sig sig-object py" id="src.geometor.orders.__version__">
-        <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.1.0'</span></span><a class="headerlink" href="#src.geometor.orders.__version__" title="Link to this definition">¶</a></dt>
+        <span class="sig-prename descclassname"><span class="pre">src.geometor.orders.</span></span><span class="sig-name descname"><span class="pre">__version__</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">'0.2.0'</span></span><a class="headerlink" href="#src.geometor.orders.__version__" title="Link to this definition">¶</a></dt>
         <dd></dd></dl>
 
         </section>
@@ -920,6 +979,7 @@
     <aside class="aside-types">
       <h3>Types</h3>
       <ul>
+        <li><a href="../../../../../types/canon.html">canon</a></li>
         <li><a href="../../../../../types/log.html">log</a></li>
       </ul>
     </aside>
@@ -945,7 +1005,7 @@
 
   <script src="../../../../../_static/jquery.js?v=5d32c60e"></script>
   <script src="../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-  <script src="../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../_static/documentation_options.js?v=938c9ccc"></script>
   <script src="../../../../../_static/doctools.js?v=fd6eb6e6"></script>
   <script src="../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
   <script src="../../../../../_static/js/collection_controls.js?v=aec22690"></script>

@@ -24,3 +24,12 @@ Cross-Org Synthesis
 
 - **To `phiarchitect/orders <https://phiarchitect.github.io/orders>`_** — Provides exact irrational and metallic proportions (``√2``, ``√3``, ``φ``), Palladian room ratios, and wallpaper symmetry groups underlying architectural composition and ornament.
 - **To `photon-platform/orders <https://photon-platform.github.io/orders>`_** — Provides formal DAGs, group-inclusion lattices, and axiomatic hierarchies complementing library classifications (LCC, Dewey, PMEST) and hypertext structures.
+
+From Classical Treatises to Exact Symbolic Proofs
+-------------------------------------------------
+
+Every geometric order here pairs historical treatises with zero-float symbolic verification:
+
+1. **Primary Geometric Canons** — Linked directly to companion GEOMETOR critical editions (*Euclid*, *Pappus*, *Nicomachus*, *Pacioli*, *Kepler*, *Klein*, *Hilbert*).
+2. **Exact Constructive Models** — Built in exact integer, rational, and radical SymPy algebra with straightedge-and-compass provenance.
+3. **Interactive Vector Plates** — Rendered directly from verified geometric models for visual inspection and cross-domain bridge studies.

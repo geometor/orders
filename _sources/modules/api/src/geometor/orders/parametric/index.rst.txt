@@ -39,6 +39,9 @@ Functions
    src.geometor.orders.parametric.quadrance_exact
    src.geometor.orders.parametric.build_dynamic_symmetry_model
    src.geometor.orders.parametric.render_dynamic_symmetry_svg
+   src.geometor.orders.parametric.janet_shell_capacity_exact
+   src.geometor.orders.parametric.tetrahedral_shell_sum_exact
+   src.geometor.orders.parametric.telluric_helix_exact
 
 
 Module Contents
@@ -250,5 +253,43 @@ Module Contents
    Render the exact ``geometor.model`` Dynamic Symmetry ladder via ``geometor.explorer``.
 
    :returns: XML-valid interactive GEOMETOR SVG string.
+
+
+.. py:function:: janet_shell_capacity_exact(period: int) -> sympy.Integer
+
+   Compute Charles Janet's exact ``2*k**2`` Left-Step period capacity symbolically.
+
+   Periods pair symmetrically as ``(2, 2, 8, 8, 18, 18, 32, 32, ...)`` where
+   ``k = floor((period + 1) / 2)``.
+
+   :param period: Positive integer Janet period index (``period >= 1``).
+
+   :returns: Exact :class:`sympy.Integer` capacity ``2 * k**2``.
+
+   :raises ValueError: If ``period < 1``.
+
+
+.. py:function:: tetrahedral_shell_sum_exact(max_period: int) -> sympy.Integer
+
+   Return the exact cumulative element count across the first ``max_period`` Janet periods.
+
+   Matches doubled tetrahedral-number packing (``2, 4, 12, 20, 38, 56, 88, 120``).
+
+   :param max_period: Positive number of Janet periods (``max_period >= 1``).
+
+   :returns: Exact :class:`sympy.Integer` cumulative capacity.
+
+
+.. py:function:: telluric_helix_exact(atomic_weight: sympy.Rational | int, circumference: int = 16) -> tuple[sympy.Expr, sympy.Expr, sympy.Rational]
+
+   Compute exact symbolic 3D coordinates on Chancourtois's 1862 *Vis Tellurique* helix.
+
+   A 45-degree cylindrical helix of period ``circumference = 16`` (oxygen atomic weight)
+   places homologous chemical elements along vertical generators of the unit cylinder.
+
+   :param atomic_weight: Exact rational or integer atomic weight (e.g. ``16`` for Oxygen).
+   :param circumference: Helical period base (default ``16``).
+
+   :returns: Exact symbolic tuple ``(cos(theta), sin(theta), atomic_weight / circumference)``.
 
 

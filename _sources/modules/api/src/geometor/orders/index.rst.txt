@@ -61,9 +61,12 @@ Functions
    src.geometor.orders.plan_harvest
    src.geometor.orders.build_dynamic_symmetry_model
    src.geometor.orders.classify_schlafli
+   src.geometor.orders.janet_shell_capacity_exact
    src.geometor.orders.metallic_mean
    src.geometor.orders.quadrance_exact
    src.geometor.orders.render_dynamic_symmetry_svg
+   src.geometor.orders.telluric_helix_exact
+   src.geometor.orders.tetrahedral_shell_sum_exact
 
 
 Package Contents
@@ -555,6 +558,20 @@ Package Contents
    :raises ValueError: If ``p < 3`` or ``q < 3``.
 
 
+.. py:function:: janet_shell_capacity_exact(period: int) -> sympy.Integer
+
+   Compute Charles Janet's exact ``2*k**2`` Left-Step period capacity symbolically.
+
+   Periods pair symmetrically as ``(2, 2, 8, 8, 18, 18, 32, 32, ...)`` where
+   ``k = floor((period + 1) / 2)``.
+
+   :param period: Positive integer Janet period index (``period >= 1``).
+
+   :returns: Exact :class:`sympy.Integer` capacity ``2 * k**2``.
+
+   :raises ValueError: If ``period < 1``.
+
+
 .. py:function:: metallic_mean(n: int) -> MetallicOrder
 
    Compute the exact symbolic ``n``-th metallic mean ``(n + sqrt(n**2 + 4)) / 2``.
@@ -583,7 +600,31 @@ Package Contents
    :returns: XML-valid interactive GEOMETOR SVG string.
 
 
+.. py:function:: telluric_helix_exact(atomic_weight: sympy.Rational | int, circumference: int = 16) -> tuple[sympy.Expr, sympy.Expr, sympy.Rational]
+
+   Compute exact symbolic 3D coordinates on Chancourtois's 1862 *Vis Tellurique* helix.
+
+   A 45-degree cylindrical helix of period ``circumference = 16`` (oxygen atomic weight)
+   places homologous chemical elements along vertical generators of the unit cylinder.
+
+   :param atomic_weight: Exact rational or integer atomic weight (e.g. ``16`` for Oxygen).
+   :param circumference: Helical period base (default ``16``).
+
+   :returns: Exact symbolic tuple ``(cos(theta), sin(theta), atomic_weight / circumference)``.
+
+
+.. py:function:: tetrahedral_shell_sum_exact(max_period: int) -> sympy.Integer
+
+   Return the exact cumulative element count across the first ``max_period`` Janet periods.
+
+   Matches doubled tetrahedral-number packing (``2, 4, 12, 20, 38, 56, 88, 120``).
+
+   :param max_period: Positive number of Janet periods (``max_period >= 1``).
+
+   :returns: Exact :class:`sympy.Integer` cumulative capacity.
+
+
 .. py:data:: __version__
-   :value: '0.1.0'
+   :value: '0.2.0'
 
 
