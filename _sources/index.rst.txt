@@ -8,6 +8,10 @@
 Geometric Orders
 ================
 
+.. image:: _static/medallion.svg
+   :alt: Geometric Orders Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 .. figure:: _static/images/dynamic_symmetry_orders.svg

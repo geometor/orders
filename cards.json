@@ -8,7 +8,7 @@
     "title": "Geometric Orders",
     "base_url": "https://geometor.github.io/orders",
     "github_url": "https://github.com/geometor/orders",
-    "emblem": "https://geometor.github.io/orders/_static/logo.png"
+    "emblem": "https://geometor.github.io/orders/_static/medallion.svg"
   },
   "cards": {
     "about/index": {
@@ -20,7 +20,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Across 65 repositories, GEOMETOR curates classical geometric treatises (Fontes Geometrici), axiomatic philosophies (Bibliotheca Noetica), constructive catalogs (Synthesis & Constructio), and living-geometry studies (Morphogenesis &…",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "About"
     },
     "canon/constructive-hierarchies": {
@@ -33,7 +33,7 @@
       "hero_kicker": "Pillar IV · Constructive Hierarchies",
       "description": "Émile Lemoine’s Géométrographie complexity measure, D’Arcy Thompson’s coordinate-grid transformations, and GEOMETOR generation-depth field towers.",
       "description_source": "meta",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Constructive Hierarchies"
     },
     "canon/deductive-orders": {
@@ -46,7 +46,7 @@
       "hero_kicker": "Pillar I · Deductive Orders",
       "description": "Euclid’s Elements, Pappus’s Mathematical Collection, Pasch, and Hilbert’s Grundlagen — prerequisite DAGs, problem genera, and the axioms of order (Anordnung).",
       "description_source": "meta",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Deductive Orders"
     },
     "canon/index": {
@@ -58,7 +58,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Sixteen foundational mathematical works tracing deductive dependency graphs, proportional ratios, polyhedral symmetry lattices, and constructive field hierarchies across the GEOMETOR archive.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Mathematical Orders Canon"
     },
     "canon/proportional-orders": {
@@ -71,7 +71,7 @@
       "hero_kicker": "Pillar II · Proportional Orders",
       "description": "Nicomachus, Pacioli’s De Divina Proportione, Dürer, Jay Hambidge’s Dynamic Symmetry, and the Palladian & Metallic Means canon.",
       "description_source": "meta",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Proportional Orders"
     },
     "canon/symmetry-polyhedral-orders": {
@@ -84,7 +84,7 @@
       "hero_kicker": "Pillar III · Symmetry & Polyhedra",
       "description": "Plato’s Timaeus, Kepler’s Harmonices Mundi, Felix Klein’s Erlanger Programm, Coxeter’s Regular Polytopes, and Fedorov/Pólya’s 17 wallpaper groups.",
       "description_source": "meta",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Symmetry & Polyhedral Orders"
     },
     "changelog": {
@@ -96,7 +96,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Initialize geometor.orders (code archetype): Exact symbolic mathematical, geometric, proportional, and symmetry orders connecting classical canons to SymPy and geometor.model..",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "changelog"
     },
     "connect": {
@@ -108,7 +108,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Join the discussion, report issues, or contribute via GitHub:",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "demos/demo": {
@@ -119,7 +119,7 @@
       "url": "https://geometor.github.io/orders/demos/demo.html",
       "kicker": "GEOMETOR • orders",
       "description_source": "empty",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -131,7 +131,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Demos"
     },
     "glossary": {
@@ -143,7 +143,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Jay Hambidge’s proportional system generated by compass sweeps of diagonals from the unit square through root rectangles 1 : √2, 1 : √3, 1 : 2, 1 : √5, and the golden section φ.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Glossary"
     },
     "index": {
@@ -155,7 +155,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "geometor/orders distills the mathematical orders underlying both architecture (phiarchitect/orders) and information (photon-platform/orders) into 100% exact symbolic SymPy algebra and pure straightedge-and-compass geometor.model…",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image": "https://geometor.github.io/orders/_static/images/dynamic_symmetry_orders.svg",
       "image_alt": "Exact Symbolic Dynamic Symmetry Root-Rectangle and Golden Section Ladder"
     },
@@ -168,7 +168,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Initialized geometor.orders (code archetype) via clerk init: Exact symbolic mathematical, geometric, proportional, and symmetry orders connecting classical canons to SymPy and geometor.model..",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Initialize orders (code)",
       "facets": {
         "author": "phiarchitect",
@@ -191,7 +191,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Chronological development and research log for geometor.orders.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Log"
     },
     "modules/api/src/geometor/orders/__main__/index": {
@@ -203,7 +203,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Module execution entrypoint for python -m geometor.orders.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders.__main__"
     },
     "modules/api/src/geometor/orders/app/index": {
@@ -215,7 +215,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "CLI entrypoint for querying geometor/orders shelf and exact symbolic engines.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders.app"
     },
     "modules/api/src/geometor/orders/catalog/index": {
@@ -227,7 +227,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Typed shelf catalog models and JSON loader for GEOMETOR mathematical orders.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders.catalog"
     },
     "modules/api/src/geometor/orders/harvester/index": {
@@ -239,7 +239,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Rights-aware archival harvester and SHA-256 provenance ledger for GEOMETOR Orders.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders.harvester"
     },
     "modules/api/src/geometor/orders/index": {
@@ -251,7 +251,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Exact symbolic mathematical, proportional, polyhedral, and symmetry orders for GEOMETOR.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders"
     },
     "modules/api/src/geometor/orders/parametric/index": {
@@ -263,7 +263,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Exact symbolic mathematical, proportional, polyhedral, and symmetry order engines.",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "src.geometor.orders.parametric"
     },
     "modules/index": {
@@ -275,7 +275,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "API summary for geometor.orders:",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Modules"
     },
     "studies/index": {
@@ -287,7 +287,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "geometor.orders.build_dynamic_symmetry_model() constructs the canonical root-rectangle progression and golden rectangle purely by compass-and-straightedge targeted intersections from the unit square O(0,0), A(1,0), B(1,1), C(0,1):",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image": "https://geometor.github.io/orders/_static/images/dynamic_symmetry_orders.svg",
       "image_alt": "Exact Symbolic Dynamic Symmetry Ladder rendered by geometor.explorer"
     },
@@ -299,7 +299,7 @@
       "url": "https://geometor.github.io/orders/todos/",
       "kicker": "GEOMETOR • orders",
       "description_source": "empty",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Todos"
     },
     "usage/index": {
@@ -311,7 +311,7 @@
       "kicker": "GEOMETOR • orders",
       "description": "Run the orders command-line interface or verify the repository locally with uv on Python 3.13:",
       "description_source": "fallback",
-      "emblem": "https://geometor.github.io/orders/_static/logo.png",
+      "emblem": "https://geometor.github.io/orders/_static/medallion.svg",
       "image_alt": "Usage"
     }
   },
